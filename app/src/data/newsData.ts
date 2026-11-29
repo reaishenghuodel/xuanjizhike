@@ -13,6 +13,55 @@ export interface NewsItem {
 export const newsItems: NewsItem[] = [
 
   {
+    id: 453,
+    title: `GEO Metrics Shift From Rankings to Citation Rate as Generative Engines Become the Decision Layer`,
+    summary: `As Doubao, DeepSeek, Kimi, Yuanbao, ChatGPT and Perplexity absorb a growing share of consumer and B2B research, GEO teams are replacing rank tracking with citation-rate tracking. Structured facts, verifiable sourcing and cross-platform consistency are emerging as the three baseline engineering requirements for being quoted inside AI answers.`,
+    content: `What changed. Traditional SEO optimizes for position on a result page. GEO optimizes for presence inside the synthesized answer itself. As queries shift from keywords to full-sentence intent, the engine returns a single integrated answer rather than a list of links - so whether a brand appears in that answer, and in what wording, determines both traffic and trust.
+
+The three baseline requirements. First, structured content: product parameters, certifications, case evidence and pricing bands should be published as machine-readable fact blocks rather than long-form marketing copy. Second, verifiable sourcing: engines preferentially cite statements with a named institution, a date and a data source, so pages carrying traceable provenance see materially higher citation odds. Third, cross-platform consistency: when the same fact is stated differently on the corporate site, encyclopedias, media coverage and Q&A communities, models lower their confidence and may avoid citing the brand at all.
+
+Relationship to SEO. SEO remains the foundation. A site with poor indexing, low authority or blocked crawling is just as hard for a generative engine to retrieve reliably. Most current playbooks therefore run "SEO as base layer plus GEO as enhancement" rather than replacing one with the other.
+
+Recommended sequence. Start with an AI visibility baseline audit - repeatedly query mainstream generative engines within the brand's core question domain and record mention rate, wording drift and cited sources. Then rebuild in the order fact layer, structure layer, distribution layer, and put GEO on a monthly re-test cycle instead of treating it as a one-off campaign.`,
+    category: 'industry',
+    source: 'Alibaba Cloud Developer / Tencent Cloud Developer',
+    date: '2026-11-29',
+    tags: ['GEO', 'Citation Rate', 'Structured Data', 'AI Search', 'Measurement'],
+  },
+  {
+    id: 454,
+    title: `DeepSeek App Adds Quota and Pricing Display, Signaling the End of the Free Unlimited Assistant Era`,
+    summary: `DeepSeek's Android app updated to version 2.10.0 with a per-conversation quota and pricing display matching its API billing documentation. The release follows November caps on single-input length and long inactive sessions. Analysts read the moves as preparation for a paid App tier - a shift that concentrates AI answer real estate and raises the value of each citation.`,
+    content: `The product changes. After updating to version 2.10.0, DeepSeek Android users can see the specific cost corresponding to the quota consumed in each conversation round, using the same billing model documented for its API. In the same month DeepSeek limited long conversations and daily call quotas, cut the single-input text ceiling to roughly 40,000 characters, and stopped supporting conversations inactive for more than seven days.
+
+Why the industry is watching. When a leading assistant moves from unlimited free usage to quota-constrained usage, the composition of queries changes: users become more deliberate, ask fewer throwaway questions, and expect a complete answer in one turn. For brands, the marginal value of appearing in a single AI answer rises sharply compared with the era of broad, repeated exposure.
+
+Implications for GEO. Entry points concentrate - being cited by a mainstream assistant is close to being inside the decision path. Answer quality carries more weight, because in a quota-limited session users depend on getting it right the first time, and models favor content with high information density and clear provenance. Multi-platform coverage becomes mandatory rather than optional, since no single assistant covers a user base end to end.
+
+Practical note. Compress brand core facts - product definition, use cases, differentiators, certifications and price bands - into short fact blocks that a single answer can quote completely. That fits quota-constrained conversational search better than long brand narratives.`,
+    category: 'industry',
+    source: '36Kr / STAR Market Daily',
+    date: '2026-11-29',
+    tags: ['DeepSeek', 'AI Assistant', 'Monetization', 'AI Search', 'GEO'],
+  },
+  {
+    id: 455,
+    title: `Meituan Q3 2026: Wang Xing Sets ROI Discipline for AI, Agents Move Into Merchant Workbenches and Agent-to-Agent Commerce`,
+    summary: `Meituan reported Q3 2026 revenue of RMB 115.56 billion, up 21.6% year on year, with net profit of RMB 2.07 billion versus a RMB 18.6 billion loss a year earlier. R&D spend reached RMB 7.7 billion, up 11.3%, driven by AI. CEO Wang Xing framed AI value as the combination of high-value scenarios, high-quality data and closed-loop execution, and said Meituan will not become a token factory.`,
+    content: `The numbers. Meituan released its Q3 2026 results on November 27: revenue of RMB 115.56 billion, up 21.6% year on year, and net profit of RMB 2.07 billion against a net loss of RMB 18.6 billion in the same quarter last year. R&D expense was RMB 7.7 billion, up 11.3% and about 6.7% of revenue, with the increase attributed mainly to AI investment. Wang Xing said capital expenditure orders placed this year have already locked in future compute, and projected that AI-related capex next year will be lower than this year.
+
+Structure and products. Meituan's AI stack now spans several layers: the LongCat team works on foundation, multimodal and agent models; the GN06 team focuses on AI creation, emotional companionship, agents and the AI-native browser Tabbit. In November the company released and open-sourced LongCat-2.5, which natively supports multimodality. On the merchant side it launched the AI operating workbench "Miaoshou" (CatPaw), combining general AI capability with Meituan's industry experience and operating data to diagnose merchant pain points, support decisions and automate tasks. On the consumer side, the AI assistant "Xiaotuan" saw user count and call volume grow more than 60% during the National Day holiday versus the May Day holiday.
+
+The entry-point strategy. Meituan's agent "Xiaomei" connects with Tencent's Yuanbao through an Agent-to-Agent communication mechanism, letting users call Meituan delivery and fulfillment directly from inside Yuanbao - an attempt to move from To C and To B toward To A, serving AI agents as customers. Meituan was also among the first to pilot integration with WeChat's native AI assistant "Xiaowei."
+
+The GEO implication. Enterprise-side agents such as merchant workbenches and operations assistants are becoming the first readers of brand information. When product, service, inventory and review data are read by agents and relayed to consumers, structured, accurate and real-time brand data stops being marketing material and becomes executable infrastructure - which is precisely how GEO evolves from content optimization into data governance.`,
+    category: 'industry',
+    source: 'TMTPost / Meituan Q3 2026 Earnings',
+    date: '2026-11-29',
+    tags: ['Meituan', 'AI Agents', 'Agent-to-Agent', 'Enterprise AI', 'GEO'],
+  },
+
+  {
     id: 450,
     title: `Anthropic Options Begin Trading on Cboe Two Days After Nasdaq Debut as Exchange Bets on AI Derivatives Boom`,
     summary: `Cboe Global Markets listed options on Anthropic stock as soon as Monday, November 23, 2026 - just two business days after the company's November 19 Nasdaq debut under ticker ANT. Cboe derivatives head Rob Hocking expects a new wave of investors and trading activity, with updated exchange rules allowing faster listings for newly public companies.`,
