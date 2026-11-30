@@ -13,6 +13,55 @@ export interface NewsItem {
 export const newsItems: NewsItem[] = [
 
   {
+    id: 456,
+    title: `Yann LeCun Argues Text-Only Training Cannot Reach Human-Level AI: 20 Trillion Tokens Equals a Four-Year-Old's Visual Intake`,
+    summary: `Turing Award winner Yann LeCun used a simple arithmetic argument to rebut the industry's bet on scaling text corpora: a frontier LLM trains on roughly 20 trillion tokens, about 100TB of information, while a four-year-old absorbs roughly the same 100TB through vision alone across 16,000 waking hours at about 2MB per second. His conclusion is that text captures only a narrow, abstract slice of human knowledge, so models trained purely on writing lack grounded intuition about physics, causality and space.`,
+    content: `The arithmetic. LeCun notes a typical large language model trains on about 20 trillion tokens. At roughly three bytes per token, 20 to 30 trillion tokens is essentially all publicly available text on the internet - about 100TB of information. Reading that volume would take a person several thousand years. A child, by contrast, is awake about 16,000 hours in four years, and the optic nerve delivers information to the brain at roughly 2MB per second. Multiply the rate by the waking hours and the result is again close to 100TB.
+
+Why it matters. On LeCun's account, a four-year-old has already absorbed as much raw data through vision as the largest frontier language models process during pretraining. This exposes what he considers a fundamental misconception: the belief that bigger text datasets and bigger models will naturally evolve into AGI. Text captures only a narrow and abstract slice of human knowledge, so models trained on writing alone lack solid intuition for physics, causality and spatial reasoning.
+
+Supporting evidence. LeCun points to a DeepMind paper by Tom Zahavy arguing that LLMs cannot replace human genius because they lack the kind of creative leap that human researchers make. Zahavy's proposed remedy is that AI systems need the ability to run embodied simulation in virtual environments, building physical intuition about the real world before deriving formulas or writing code.
+
+Implications for AI visibility. The argument reinforces why generative engines lean so heavily on verifiable sources. When a model has no grounded physical intuition, it compensates by preferring statements that carry a named institution, a date, a data source and consistent cross-platform wording. For GEO teams this is the structural opening: machine-checkable facts published with traceable provenance are exactly what a text-bound model needs in order to answer with confidence.`,
+    category: 'industry',
+    source: 'IT Home / X interview via @vorpal_onchain / DeepMind paper (Tom Zahavy)',
+    date: '2026-11-30',
+    tags: ['LLM', 'AGI', 'World Models', 'Multimodal', 'Research'],
+  },
+  {
+    id: 457,
+    title: `Amazon Moves to Sell Its Own AI Chips to Third Parties, Turning AWS Silicon Into a Multi-Billion-Dollar Business`,
+    summary: `Bloomberg reported on November 30 that Amazon CEO Andy Jassy used the Q3 earnings call to state plainly that the company intends to sell its in-house AI chips to other companies, building what it frames as a business worth several billion dollars. The shift turns AWS custom silicon from an internal cost-reduction lever into a commercial product aimed squarely at Nvidia's dominance in AI accelerators.`,
+    content: `What was said. About ten minutes into last month's Amazon earnings call, CEO Andy Jassy made explicit something management had only hinted at before: Amazon is preparing to move aggressively into selling its own AI chips to other enterprises, positioning it as a multi-billion-dollar business.
+
+The strategic shift. Until now, Amazon's custom AI silicon primarily served AWS internally, reducing dependence on Nvidia GPUs and lowering inference costs across its own services. Selling externally converts that internal advantage into a product line that competes directly in the AI accelerator market.
+
+Supply chain context. The move lands in a tightly constrained market. Reports indicate TSMC capacity is stretched, with Samsung positioning its 2nm process to compete for next-generation ARM server CPU orders from Amazon and Google. Nvidia, meanwhile, continues to push new chip releases. Custom cloud silicon, foundry capacity and GPU supply are all tight simultaneously, and the AI compute supply chain is re-tiering around those three axes.
+
+Implications for generative search economics. Cheaper, more diverse inference capacity changes the unit economics of AI search and generative engines. When inference costs fall, engines can afford more retrieval passes and cross-verification per query, which expands the pool of content eligible for citation but also raises the bar on sourcing reliability. For GEO practitioners the practical consequence is that machine-verifiable facts gain value while low-quality volume content keeps losing marginal return.`,
+    category: 'industry',
+    source: 'IT Home / Bloomberg / Amazon earnings call',
+    date: '2026-11-30',
+    tags: ['AI Compute', 'Custom Silicon', 'AWS', 'Nvidia', 'Cloud'],
+  },
+  {
+    id: 458,
+    title: `AI Data Startup Mercor Plans Asia Expansion at a $20 Billion Valuation as Training Data Becomes the Scarce Input`,
+    summary: `Mercor, a San Francisco-based AI data company that supplies training data and related services to OpenAI and Anthropic, plans to open an Asia office next year to expand its regional client base. It is among the most closely watched AI startups of the year, with a latest valuation of $20 billion. Before the office opens, Mercor has already engaged multiple Asian AI companies to research their product and service needs.`,
+    content: `The move. Mercor plans to establish an Asia office next year, extending its regional customer base. The company is headquartered in San Francisco and provides AI training data and related services to clients including OpenAI and Anthropic.
+
+Valuation. Mercor is one of the hottest AI startups of the year, with a latest valuation of $20 billion - among the fastest valuation climbs in the AI infrastructure layer.
+
+Signaling before landing. Rather than a pure brand-presence play, the expansion is preceded by client research: Mercor has already approached multiple Asian AI companies to study their product and service requirements, suggesting the office is meant to integrate both demand and supply in the region.
+
+Why it matters. As model capabilities converge, high-quality, well-annotated and compliance-traceable training and evaluation data becomes the scarce resource. The direct implication for enterprises is that first-party operational data, domain expert judgment and documented real-world cases are shifting from internal assets to externally citable sources that models will trust. For GEO, public, attributable and verifiable industry data is one of the highest-weight entry points into AI-generated answers.`,
+    category: 'industry',
+    source: '36Kr / Sina Finance',
+    date: '2026-11-30',
+    tags: ['AI Data', 'Training Data', 'Startups', 'Expansion', 'Business Model'],
+  },
+
+  {
     id: 453,
     title: `GEO Metrics Shift From Rankings to Citation Rate as Generative Engines Become the Decision Layer`,
     summary: `As Doubao, DeepSeek, Kimi, Yuanbao, ChatGPT and Perplexity absorb a growing share of consumer and B2B research, GEO teams are replacing rank tracking with citation-rate tracking. Structured facts, verifiable sourcing and cross-platform consistency are emerging as the three baseline engineering requirements for being quoted inside AI answers.`,
