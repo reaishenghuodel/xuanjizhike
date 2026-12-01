@@ -13,6 +13,54 @@ export interface NewsItem {
 export const newsItems: NewsItem[] = [
 
   {
+    id: 459,
+    title: `GEO Measurement White Paper: China Market Projected at 94.2 Billion Yuan as 67% of Marketing Leads Put "AI Visibility" on Annual Scorecards`,
+    summary: `A research group on generative engine optimization published a white paper on GEO measurement and metrics (December 2026 edition) on November 25. It estimates China's GEO service provider market at roughly 1.6 billion yuan in Q1 2026 and about 94.2 billion yuan for the full year, while 67% of corporate marketing leads have already added "AI visibility" to annual performance targets. Visibility, top-3 share, recommendation rate and source-score definitions still vary between providers.`,
+    content: `Market size. The white paper, compiled by the Generative Engine Optimization Applied Research Group, puts China's GEO service provider market at about 1.6 billion yuan in the first quarter of 2026 and projects roughly 94.2 billion yuan for the full year. In the same survey, 67% of corporate marketing leads said they had made "AI visibility" a formal annual performance metric, a signal that GEO has moved from experimental marketing spend into the brand KPI system.
+
+The metric framework. The report builds an evaluation framework anchored on metric definitions rather than case screenshots. It defines and describes measurement methods for visibility, top-3 share, number one share, recommendation rate, pinned rate, mention rate, source score and semantic recognition accuracy, and adds verifiable elements such as project duration, platform coverage and statistical baseline. The intent is to move GEO evaluation from one-off screenshots to continuous observation.
+
+Why definitions matter. The report concedes that industry definitions are not yet standardized: providers define "visibility" and "recommendation rate" differently, which complicates procurement and renewal. It uses the publicly disclosed metric definitions of five providers, including Oubo Dongfang, Yishan Technology, Zhaixing AI, Zhitui Times and Marketingforce, as comparison samples.
+
+Implications. Once buyers score AI visibility on a unified basis, the deliverable shifts from content placement to reproducible observation reports. For agencies, the ability to provide cross-platform, repeatable measurement will decide renewals more directly than content volume. For brands, the practical first step is internal agreement on what counts as being recommended by an AI before tenders are issued.`,
+    category: 'industry',
+    source: 'Phoenix Shenzhen / GEO Applied Research Group white paper (PPFZZL-2026-GEO-044)',
+    date: '2026-12-01',
+    tags: ['GEO', 'Measurement', 'Market Size', 'Metrics', 'AI Search'],
+  },
+  {
+    id: 460,
+    title: `2026 GEO Procurement Guide: As SEO Traffic Plateaus, Doubao and Qwen Become the New Decision Funnel`,
+    summary: `IT Home published a 2026 GEO procurement and vendor selection guide on November 30. It argues that generative AI has penetrated commercial scenarios deeply enough that large models such as Doubao and Qwen are replacing traditional search engines as the entry point for product research and purchase decisions, while traditional SEO faces both rising acquisition costs and a traffic ceiling.`,
+    content: `The entry point has moved. The guide states that in 2026 large models including ByteDance's Doubao and Alibaba's Qwen are gradually replacing traditional search engines as the primary entry point for users seeking commercial information or making purchase decisions. Brand equity built around web rankings does not transfer directly to conversational answers: a generative engine returns a synthesized answer rather than a ranked list of blue links.
+
+SEO's double bind. Traditional SEO is simultaneously squeezed by sharply rising acquisition costs and a traffic ceiling, and existing ranking strategies are losing effectiveness in AI dialogue scenarios. This matches what many brands report in practice, namely falling search traffic alongside rising AI-channel inquiries that are hard to attribute.
+
+Where GEO fits. The article positions generative engine optimization as the core lever for brands entering the AI search channel, and frames its advice around vendor comparison and risk avoidance, stressing that buyers should verify in-house technical depth and measurement capability rather than judging by case screenshots.
+
+Procurement advice. While industry metric definitions remain unsettled, the practical recommendation is to specify the observation platform list, the statistical period and baseline data inside the contract, so disputes over whether an answer counted as a recommendation are resolved at signing rather than in a quarterly review meeting.`,
+    category: 'industry',
+    source: 'IT Home (2026-11-30)',
+    date: '2026-12-01',
+    tags: ['GEO', 'Procurement', 'AI Search', 'SEO', 'Market'],
+  },
+  {
+    id: 461,
+    title: `AI Agents Enter a Governance Phase: Multi-Agent Coordination Standard YD/T 7360-2026 Takes Effect December 1`,
+    summary: `Chinese communications industry standard YD/T 7360-2026, "Key Foundational AI Technologies - Technical Requirements for Multi-Agent Coordination," took effect on December 1, 2026, standardizing communication, interaction and service capabilities between agents. The move aligns with a broader 2026 shift in which enterprises treat agents as long-running software execution units wired into business systems and subject to governance, not as one-off demos.`,
+    content: `The standard. YD/T 7360-2026 specifies technical requirements for multi-agent coordination, covering how agents communicate, interact and expose service capabilities to one another. It is one of the earlier Chinese industry standards aimed at multi-agent coordination rather than single-model capability, and agent vendors including AutoAgents.ai participated in drafting it.
+
+The shift in framing. The standard lands alongside a broader change in how the industry talks about agents. The most important 2026 development is not that agents suddenly became fully autonomous, but that organizations began treating them as software execution units that run continuously, connect to enterprise systems and must be governed.
+
+Where enterprises actually are. According to the 2026 China Enterprise AI Agent Insight Report, enterprises are expanding the number of agents in production environments, covering both single-platform multi-agent collaboration and cross-platform agent interoperability. Most, however, remain in the exploration stage, with only some AI-prioritized large and mid-sized firms reaching scale.
+
+AgentOps becomes the bottleneck. As agents move into core workflows, AgentOps has become the operational requirement of 2026: real-time monitoring of each agent's execution state, audit of decision chains, permission control and exception handling. For GEO practitioners the implication is that brand information must not only be quotable in an answer but also machine-parseable and verifiable when an agent retrieves, compares and transacts on the brand's behalf.`,
+    category: 'industry',
+    source: 'AutoAgents.ai company news / YD/T 7360-2026 / 2026 China Enterprise AI Agent Insight Report',
+    date: '2026-12-01',
+    tags: ['AI Agents', 'Multi-Agent', 'Standards', 'Enterprise', 'AgentOps'],
+  },
+  {
     id: 456,
     title: `Yann LeCun Argues Text-Only Training Cannot Reach Human-Level AI: 20 Trillion Tokens Equals a Four-Year-Old's Visual Intake`,
     summary: `Turing Award winner Yann LeCun used a simple arithmetic argument to rebut the industry's bet on scaling text corpora: a frontier LLM trains on roughly 20 trillion tokens, about 100TB of information, while a four-year-old absorbs roughly the same 100TB through vision alone across 16,000 waking hours at about 2MB per second. His conclusion is that text captures only a narrow, abstract slice of human knowledge, so models trained purely on writing lack grounded intuition about physics, causality and space.`,
