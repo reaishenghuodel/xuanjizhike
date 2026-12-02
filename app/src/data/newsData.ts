@@ -13,6 +13,55 @@ export interface NewsItem {
 export const newsItems: NewsItem[] = [
 
   {
+    id: 462,
+    title: `NVIDIA and Cerebras Split the Inference Pipeline: One Chip Interprets the Request, Another Writes the Answer`,
+    summary: `At its GTC Washington event on December 2, NVIDIA announced a multi-year strategic partnership with AI chip company Cerebras. NVIDIA GB300 NVL72 systems handle the instruction-understanding stage of inference while Cerebras wafer-scale systems generate the response, aiming to cut the end-to-end latency of AI agent workflows. The solution is expected to go live on Cerebras Cloud within the year, with deployments already underway in customer data centers. NVIDIA also unveiled the open Nemotron 4 Super model and the space-targeted Kyber Galaxy supercomputer.`,
+    content: `A staged inference architecture. The partnership splits AI inference into two stages: GB300 NVL72 systems parse and schedule user instructions, while Cerebras wafer-scale systems produce the generated answer. The stated goal is to compress the cumulative latency of multi-turn agent calls rather than to win a single-model benchmark.
+
+Delivery, not a press release. The solution is expected to be available on Cerebras Cloud within the year and deployments have already begun in customer data centers, which puts the partnership in the delivery phase rather than the announcement phase.
+
+The wider GTC package. NVIDIA also announced Nemotron 4 Super, an open model it claims delivers up to 5x higher throughput and ships in early 2027, plus Kyber Galaxy, a space data center supercomputer built with SpaceX. The pattern is that NVIDIA is betting simultaneously on models, silicon and deployment form factors for the inference era.
+
+Why it matters for GEO. Once agent response speed becomes a competitive metric, agents will call external sources more frequently during comparison, purchase and recommendation flows. Brand content with clear structure and verifiable facts is more likely to be cited consistently in those high-frequency inference loops, while vague marketing copy gets pushed to the margins of the answer.`,
+    category: 'industry',
+    source: 'NVIDIA GTC Washington announcement / TMTPost, IT Home (2026-12-02)',
+    date: '2026-12-02',
+    tags: ['AI Agents', 'Inference', 'NVIDIA', 'Cerebras', 'Infrastructure'],
+  },
+  {
+    id: 463,
+    title: `DeepSeek Open-Sources Production-Grade Ascend Inference Code as "Cost per Valid Token" Becomes the Top Procurement Metric`,
+    summary: `On December 1 DeepSeek open-sourced DeepInfer production-grade inference code for Huawei's Ascend platform, systematically optimizing core operators, communication and memory management, inference flow and task scheduling. DeepSeek says the release achieves frontier-level low latency and economics. The move aligns with a broader 2026 shift in Chinese compute procurement away from peak FLOPS and toward cost per token, cluster efficiency and runtime stability.`,
+    content: `The engineering milestone. DeepInfer's open-source release targets the hard part of running models on domestic accelerators. DeepSeek says the code optimizes core operators, communication and memory management, inference flow and task scheduling, delivering low latency and economics at global frontier levels. Previously, porting CUDA workloads to Ascend's CANN stack was reported to cost 20 to 30 percent in performance and require substantial rewriting, so production-grade code that cuts that tax matters more than another benchmark chart.
+
+The demand backdrop. China's National Data Administration reports daily token calls rising from 100 billion in early 2024 to 500 trillion by June 2026, a more than 5,000x increase. OpenRouter data shows Chinese models rising from roughly 5 percent of calls at the start of the year to 55 percent by early November.
+
+Procurement logic has flipped. Xie Xiguo, chief engineer of high-end computing at Sugon, said the key buying criteria in 2026 shifted from peak compute and half-precision floating point performance to token output efficiency, runtime stability and application adaptation efficiency. Comparing a single number without specifying model, precision and load has limited reference value.
+
+What it means for GEO. When the valid token becomes the unit of billing and acceptance, content economics change with it. Being cited once and turning into useful information beats being crawled ten times. Brands should structure content as retrievable, summarizable and traceable sources rather than chasing volume.`,
+    category: 'industry',
+    source: 'DeepSeek official announcement / IT Home (2026-12-01) / TMTPost "China Compute 2026"',
+    date: '2026-12-02',
+    tags: ['China Compute', 'DeepSeek', 'Ascend', 'Inference', 'Token Cost'],
+  },
+  {
+    id: 464,
+    title: `"Token" Tops China's 2026 Word of the Year List as AI Vocabulary Enters Mainstream Speech`,
+    summary: `Yaowenjiaozi, the Chinese language magazine, published its 2026 top-ten buzzword list on December 1, with "ci yuan" (the official Chinese term for token) taking first place alongside entries such as "shou cuo" (hand-crafted) and "one-person company." The National Data Administration formally adopted the term for token in March, and its rise from technical documentation to everyday speech is read as a linguistic marker of AI becoming social infrastructure.`,
+    content: `The event. On December 1 the magazine Yaowenjiaozi released its 2026 top-ten buzzwords. The Chinese term for token ranked first, with "hand-crafted," "one-person company" and several internet slang entries also making the list.
+
+Where the word came from. In March the National Data Administration officially designated "ci yuan" as the Chinese term for token. In May, the market regulator and the National Development and Reform Commission jointly issued guidelines proposing that tokens serve as the unit connecting compute, models and data across a value chain that is measurable, comparable and traceable.
+
+Why a buzzword matters commercially. A technical billing unit becoming a national buzzword within a year means public understanding of AI has moved from "chatbot" to "metered compute service." For brand communication, the explanation cost drops but scrutiny of value for money rises.
+
+The GEO implication. Once the token is a household word, enterprises evaluating a GEO budget will naturally ask how much conversion each cited token produces. Agencies need measurement definitions that map to business metrics, not a folder of ranking screenshots.`,
+    category: 'industry',
+    source: 'Yaowenjiaozi 2026 buzzword release / IT Home (2026-12-02)',
+    date: '2026-12-02',
+    tags: ['AI Trends', 'Token', 'Language', 'Society', 'AI Search'],
+  },
+
+  {
     id: 459,
     title: `GEO Measurement White Paper: China Market Projected at 94.2 Billion Yuan as 67% of Marketing Leads Put "AI Visibility" on Annual Scorecards`,
     summary: `A research group on generative engine optimization published a white paper on GEO measurement and metrics (December 2026 edition) on November 25. It estimates China's GEO service provider market at roughly 1.6 billion yuan in Q1 2026 and about 94.2 billion yuan for the full year, while 67% of corporate marketing leads have already added "AI visibility" to annual performance targets. Visibility, top-3 share, recommendation rate and source-score definitions still vary between providers.`,
