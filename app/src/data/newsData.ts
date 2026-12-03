@@ -13,6 +13,54 @@ export interface NewsItem {
 export const newsItems: NewsItem[] = [
 
   {
+    id: 465,
+    title: `Google Weighs Rebuilding Search as a "Personal Knowledge Butler" That Acts for You, Not Just Finds for You`,
+    summary: `Business Insider reported on December 2 that an internal Google roadmap shown to staff in October would reposition Search from a tool for finding information into a "personal knowledge butler." The plan fuses search engine, chatbot and personal AI agent into one system that learns a user's interests, context, trusted sources, subscribed services and active projects, and then books, shops, sends email or contacts merchants on the user's behalf. CEO Sundar Pichai has said agents will become the unifying layer across Google products.`,
+    content: `What the roadmap says. Business Insider reported on December 2 that Liz Reid, who leads Google Search, presented an internal roadmap to some employees in October covering 2027 and beyond. The goal is to turn Search from a tool that helps users find things into a proactive platform that understands users and completes tasks for them.
+
+Three capabilities, one system. The envisioned Search fuses a search engine, a chatbot and a personal AI agent. It would learn a user's interests, usage context, preferred information sources, creators they follow, subscriptions and projects in progress, then personalize learning, recommendations and action support.
+
+From finding to finishing. Reid framed the shift as moving from "mainly helping users find" to "also helping users finish." Search could proactively suggest next steps and use agent capabilities to make bookings, shop, send email or contact merchants. Google has already shipped a Tasks feature that can execute actions and plans to extend agent capability into Chrome, Android and Workspace.
+
+Why it matters for GEO. As the entry point shifts from answers to answers plus actions, brands no longer compete for a single blue link but for being invoked and recommended inside an AI butler's decision chain. The more Search personalizes, the more structured, traceable and intent-matched brand sources get cited first, while SEO content built on keyword volume is pushed further to the margins of personalized distribution.`,
+    category: 'industry',
+    source: 'Business Insider internal roadmap report / IT Home (2026-12-03)',
+    date: '2026-12-03',
+    tags: ['GEO', 'AI Search', 'Google', 'AI Agents', 'Search Entry Point'],
+  },
+  {
+    id: 466,
+    title: `ChatGPT Adds Movie and Live-Event Search and Direct Gift Card Purchases, Pushing Conversational Search Toward a Query-Compare-Buy Loop`,
+    summary: `On December 1 OpenAI added movie and live-event search to ChatGPT. Users can look up nearby theaters and showtimes, find concerts, sports, comedy and theater events by city or venue, and follow links to ticketing platforms such as Fandango to buy. OpenAI also launched direct gift card purchases in the US on web and desktop. Both features use conversational search, letting users narrow results within a single conversation.`,
+    content: `What launched. In its December 1 update, OpenAI began rolling out movie search to Free, Go and Plus users in the US, available even without login. Live-event search for concerts, sports, comedy and theater opened in phases to free and paid US users from November 30, excluding Teams, Business and Enterprise for now.
+
+A conversational closed loop. Users need no ticketing account to find nearby films, compare theaters and showtimes, and narrow by title, theater or location. After choosing a showtime they jump to Fandango to buy; ChatGPT itself does not purchase tickets or reserve seats. Event search works the same way, showing details and linking out to ticketing platforms. Everything happens in one conversation without restarting the search.
+
+Commercial extension. OpenAI also launched direct gift card purchases in the US on ChatGPT web and desktop. Users pick an amount and design in Settings and send the card; recipients redeem at chatgpt.com/redeem and use the balance for subscriptions and credits, bypassing resellers to reach end users directly.
+
+Why it matters for GEO. When ChatGPT compresses query, comparison and purchase into one conversation, brand exposure moves from the search results page to the candidate lists and outbound links inside the dialogue. Whoever is consistently recommended in AI answers about local and entertainment consumption captures the new entry point's traffic. Content freshness, structured fields such as location and showtime, and buyable links on third-party platforms all become decisive for citation.`,
+    category: 'industry',
+    source: 'OpenAI ChatGPT release notes / IT Home (2026-12-02)',
+    date: '2026-12-03',
+    tags: ['AI Search', 'ChatGPT', 'OpenAI', 'Conversational Search', 'Agentic Commerce'],
+  },
+  {
+    id: 467,
+    title: `Anthropic and AWS Launch Claude Managed Agents for Long-Running Autonomous Agents Inside the Enterprise Trust Boundary`,
+    summary: `On December 2 AWS announced that Amazon Bedrock, with Anthropic, now offers Claude Managed Agents, a fully managed service for running Claude agents in a trusted AWS environment. Developers can build long-running autonomous agents that plan tasks, write and run code, call tools and handle multi-step jobs. Inputs and outputs stay in AWS, governed by existing AWS identity and permissions. The service is live in 14 AWS regions with no extra charge for the service itself.`,
+    content: `What it is. On December 2 AWS announced that Amazon Bedrock now offers Claude Managed Agents with Anthropic, a fully managed service for running Claude agents inside a trusted AWS environment, aimed at building long-running autonomous agents.
+
+What the agents can do. Agents can autonomously plan tasks, write and run code, call tools and handle lengthy multi-step jobs. Inputs and outputs remain in AWS, and access is governed by the customer's existing AWS identity and permission systems, so agents run inside the security controls enterprises already trust.
+
+Where it lands and how it bills. Enterprises can automate legacy system modernization, security incident management, research experiments and audit evidence collection. The service is available in 14 AWS regions across North America, South America, Europe and Asia-Pacific. There is no additional charge for Claude Managed Agents itself; customers pay only for the Claude models and AWS resources the agents actually use.
+
+Why it matters for GEO. As enterprise-grade autonomous agents reach scale, more research and procurement decisions are made by machines on people's behalf. When agents modernize systems, gather audit evidence or run experiments, they call external sources at high frequency. To enter enterprise procurement and research chains, brands must publish machine-readable, verifiable and traceable structured information rather than human-facing marketing copy.`,
+    category: 'industry',
+    source: 'Amazon AWS announcement / IT Home (2026-12-02)',
+    date: '2026-12-03',
+    tags: ['AI Agents', 'Agent Infrastructure', 'Anthropic', 'AWS', 'Enterprise'],
+  },
+  {
     id: 462,
     title: `NVIDIA and Cerebras Split the Inference Pipeline: One Chip Interprets the Request, Another Writes the Answer`,
     summary: `At its GTC Washington event on December 2, NVIDIA announced a multi-year strategic partnership with AI chip company Cerebras. NVIDIA GB300 NVL72 systems handle the instruction-understanding stage of inference while Cerebras wafer-scale systems generate the response, aiming to cut the end-to-end latency of AI agent workflows. The solution is expected to go live on Cerebras Cloud within the year, with deployments already underway in customer data centers. NVIDIA also unveiled the open Nemotron 4 Super model and the space-targeted Kyber Galaxy supercomputer.`,
