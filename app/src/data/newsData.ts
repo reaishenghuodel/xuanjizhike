@@ -13,6 +13,54 @@ export interface NewsItem {
 export const newsItems: NewsItem[] = [
 
   {
+    id: 470,
+    title: `China's GEO Market Tops 29 Billion Yuan as Penetration Jumps From 38% to 73% in One Year`,
+    summary: `An IT Home GEO industry guide published on December 2 cited a December 2026 CAICT estimate putting China's generative engine optimization market above 29 billion yuan, up 127% year on year, with industry penetration rising from 38% in 2025 to 73% and more than 70% of mid-sized and large enterprises now carrying GEO in their core annual marketing budget. IDC data cited in the same piece puts the global GEO market at roughly 22.5 billion US dollars with a three-year compound growth rate of 123%.`,
+    content: `The headline numbers. CAICT's December 2026 estimate puts China's GEO market above 29 billion yuan with 127% year-on-year growth. Penetration climbed from 38% in 2025 to 73%, and more than 70% of mid-sized and large enterprises now include GEO in their core annual marketing budget. IDC data cited alongside it sizes the global market at about 22.5 billion US dollars with a 123% three-year CAGR.\
+
+What GEO is being defined as. The guide frames GEO as a content and source-optimization system for generative Q&A surfaces such as Doubao, DeepSeek, ERNIE, Kimi, Qwen and Tencent Yuanbao. The goal is for brand information to enter AI-synthesized answers and to be accurate, positive and capable of driving conversion, not to be a bulk content-publishing or ranking contest.\
+
+Procurement thresholds have moved up. The report argues compliance, verifiability and authority are now the core selection criteria, while local delivery capability and vertical understanding decide whether optimization work converts into business growth. It specifically calls out vendors repackaging traditional SEO as GEO, with delivery limited to press-release placement and keyword insertion and no knowledge-base building or cross-platform monitoring.\
+
+Why it matters for GEO. A 35-point penetration jump in one year moves GEO from an experimental line item into a standing budget category. That shifts buyer metrics from how much content a vendor produced toward verifiable AI visibility and citation share, and pushes deliverables toward reproducible, third-party-auditable measurement reports.`,
+    category: 'industry',
+    source: 'CAICT December 2026 estimate / IDC / IT Home (2026-12-02)',
+    date: '2026-12-04',
+    tags: ['GEO', 'Market Size', 'CAICT', 'China', 'Procurement'],
+  },
+  {
+    id: 471,
+    title: `Google Unbundles AI Training From Search History and Pre-Announces December Core Update, Splitting AI Visibility Into Three Separate Switches`,
+    summary: `Google said on November 30 that users can now keep their Search Services History while separately opting future activity out of training generative AI models, ending a policy that bundled data retention with AI training across seven services. Separately, on November 24 Google pre-announced the December 2026 core update, naming longer and more complex queries and personalized results as the two global priorities, while documentation now treats base-model training, non-search retrieval and search-side generative AI display as three independent controls.`,
+    content: `Training consent decoupled from retention. Google announced on November 30 that users can continue saving and viewing Search Services History while separately choosing not to have future activity used to train generative AI models, rolling out globally over the coming months. The previous policy bundled retention and AI training across Search, Maps, Shopping, Flights, Hotels, News and Translate, offering only all-on or all-off. Google has not stopped using search data; it only unbundled the settings, and the opt-out covers future activity only.\
+
+Update cadence compresses. On November 24 Google completed the November 2026 broad core update after 13 days and, roughly an hour later, pre-announced the December 2026 core update, a break from its usual practice. The announcement named two global priorities: understanding and ranking longer, more complex queries, and improving results for users with personalization enabled. Google also launched a Search Ranking Hub stating that organic results, AI Overviews, images, videos and map carousels all use the same utility standards and rater guidelines.\
+
+Three independent controls. Google-Extended governs base-model training and non-search retrieval such as the Gemini app, but does not prevent a page from appearing in AI Overviews or AI Mode. To opt out of search-side generative AI summaries while keeping organic ranking, a site must use the Search generative AI control in Search Console. Google also flagged a planned 2027 signal, user-agent: __usage_ai-training.\
+
+Why it matters for GEO. AI visibility is no longer one metric but three channels with separate governance: training authorization, search-side citation and agent execution. Brands must jointly manage robots.txt, Search Console switches and page-level nosnippet directives, because a single misconfiguration can make content vanish from one channel while leaving it intact in the others.`,
+    category: 'industry',
+    source: 'Google Search Status Dashboard / Search Engine Roundtable / TMTPost (2026-12-01)',
+    date: '2026-12-04',
+    tags: ['GEO', 'AI Search', 'Google', 'AI Overviews', 'Privacy Controls'],
+  },
+  {
+    id: 472,
+    title: `Overseas GEO Becomes a First-Order Need as AI-Sourced Retail Traffic Rises 393% While Organic CTR Falls 55%`,
+    summary: `A Phoenix News guide to overseas GEO vendors published on December 1 gathered three datapoints: an NP Digital survey found AI tools now account for 36% of how global users obtain answers, Adobe Analytics measured a 393% year-on-year rise in AI-sourced visits to US retail sites in Q1 2026, and Seer Interactive found organic CTR for informational queries dropping from 1.41% to 0.64% when an AI answer is present, a decline of about 55%.`,
+    content: `Behavior has already migrated. An NP Digital survey from April 2026 found AI tools already account for 36% of how users globally obtain answers. Forrester research shows 89% of B2B buyers already treat AI as a primary information source in procurement, rising to 94% in 2026. In practice overseas buyers now complete a first round of supplier shortlisting inside the AI answer itself.\
+
+Traffic up, clicks down. Adobe Analytics measured AI-sourced traffic to US retail sites up 393% year on year in Q1 2026. Seer Interactive's research found that when an AI answer exists, organic CTR for informational queries falls from 1.41% to 0.64%, roughly a 55% decline. The two numbers together describe the shift: the value of the AI channel is in being cited, not in being clicked.\
+
+Source preferences differ sharply by platform. ChatGPT cites brand official sites at 26.8%, the highest of the major platforms. Google Gemini draws 52.15% of citations from source-side content, while Perplexity's figure is only 16.4% but leans far more on community signal from Reddit, YouTube and LinkedIn. The same content performs very differently across platforms, so source structure has to be tailored per engine.\
+
+Why it matters for GEO. Overseas GEO is not translating a Chinese site into English. It is building independently verifiable fact entries inside the source pools each engine prefers. Vendor selection should be judged on platform coverage, typically 15 to 20 major AI platforms, and on whether the vendor provides reproducible, re-testable visibility reporting rather than content volume.`,
+    category: 'industry',
+    source: 'NP Digital / Adobe Analytics / Seer Interactive / Phoenix News (2026-12-01)',
+    date: '2026-12-04',
+    tags: ['GEO', 'AI Search', 'Overseas Expansion', 'AI Citations', 'E-commerce'],
+  },
+  {
     id: 465,
     title: `Google Weighs Rebuilding Search as a "Personal Knowledge Butler" That Acts for You, Not Just Finds for You`,
     summary: `Business Insider reported on December 2 that an internal Google roadmap shown to staff in October would reposition Search from a tool for finding information into a "personal knowledge butler." The plan fuses search engine, chatbot and personal AI agent into one system that learns a user's interests, context, trusted sources, subscribed services and active projects, and then books, shops, sends email or contacts merchants on the user's behalf. CEO Sundar Pichai has said agents will become the unifying layer across Google products.`,
