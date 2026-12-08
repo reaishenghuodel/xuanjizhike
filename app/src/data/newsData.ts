@@ -12,6 +12,56 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
+    id: 479,
+    title: `Google Search Console Adds Clicks and CTR for AI Overviews and AI Mode, Making AI Traffic Measurable for the First Time`,
+    summary: `On December 1, 2026 Search Console added clicks and CTR to its generative AI report worldwide, so AI Overviews and AI Mode traffic no longer shows impressions only, while query groups and impression share keep rolling out. Early third-party readings diverge: Marie Haynes saw AI features rise from 7.8% of her site's Google clicks in June 2026 to 19.8% in November, and Lily Ray's pass over 30-plus sites put giveaways, tools and account pages high with quotes, definitions and best-of lists low. UK clicks from AI features now carry a googsrc=ai-uk parameter.`,
+    content: `What shipped. On December 1, 2026, Search Console added clicks and CTR for AI Overviews and AI Mode globally inside its generative AI features report, which until then showed impressions only. Query groups and impression share are still rolling out to a subset of properties, so these new columns are the baseline available before December's core update begins.
+
+First readings split by page type. Marie Haynes reported that AI features grew from 7.8% of her site's Google clicks in June 2026 to 19.8% in November, with hands-on and recently updated pages clicked more than a definition page on the same topic. Lily Ray's pass across more than 30 sites put giveaways, tools and account pages high, and quotes, definitions and best-of lists near the bottom; other operators saw AI CTR roughly twice classic search, or below it. One site is not a benchmark.
+
+Attribution detail. When a UK user clicks an organic link inside AI Overviews, AI Mode or generative AI in Discover, Google appends googsrc=ai-uk. The parameter is not added to Ads links and does not change crawling, indexing or ranking, but it does let sites separate AI-feature traffic from ordinary organic clicks.
+
+Why it matters for GEO. Being cited by AI and being clicked from AI are now two measurable, different KPIs: flat clicks beside rising AI impressions means the answer already absorbed the decision and the site is only acting as a source. Export a baseline before the December core update, segment by page type, and keep fixed-question sampling across platforms, since Search Console only covers Google.`,
+    category: 'industry',
+    source: 'Google Search Console / Search Engine Roundtable / WiseSEO weekly (2026-12-01 to 12-06)',
+    date: '2026-12-08',
+    tags: ['GEO', 'Search Console', 'AI Overviews', 'AI Mode', 'Measurement'],
+  },
+  {
+    id: 480,
+    title: `Google Consolidates Its AI Search Documentation and Debunks Five Popular GEO Hacks, Telling Sites to Prefer Solid SEO Over AEO/GEO Tricks`,
+    summary: `On December 2, 2026 Google retired its old AI features and your website page, redirecting it to a unified guide on optimizing for generative AI features. The guide adds a myths section dismissing five widespread tactics: llms.txt and AI-only markdown files, mechanical content chunking, rewriting copy and stuffing long-tail variants for bots, inauthentic brand mentions, and AI-specific schema. Google also reworded its advice to prefer effective SEO strategies over AEO/GEO hacks, while repeating that pages must be indexed, snippet-eligible and covered by the site's Search generative AI setting.`,
+    content: `The consolidation. On December 2, 2026, Google retired the AI features and your website page, which now redirects to a single guide on optimizing sites for generative AI features. The guide explains retrieval and query fan-out, adds a section on controlling how content appears in generative AI features, and points to where AI search traffic shows up in analytics.
+
+Five myths, answered. First, llms.txt and AI-only markdown files: Google Search does not use them, so they neither help nor hurt. Second, mechanical content chunking: there is no ideal word count and no need to shatter pages, because the model reads a single page across multiple topics; layout should serve human reading. Third, rewriting copy for bots and stuffing long-tail variants: the system matches synonyms and intent, and mass-producing pages for every phrasing can trip scaled-content abuse policies. Fourth, inauthentic brand mentions across the web: returns are far below expectations and spam systems filter them. Fifth, AI-specific schema: generative search requires no proprietary markup, and ordinary schema is enough.
+
+The wording change. Google replaced apply SEO best practices in AI search with prefer effective SEO strategies over AEO/GEO hacks. The eligibility rule is unchanged: a page must be indexed and eligible for a snippet, and the site must be included in Search generative AI features in Search Console.
+
+Why it matters for GEO. Together with the November 24 document on source selection and factuality, this closes the loop: GEO is not a separate technical stack but the discipline of making facts, entities, evidence and freshness legible. Vendors selling llms.txt packages, chunking services or AI-only schema can now be answered with Google's own documentation, and the conversation can move to whether content deserves to be cited and corroborated.`,
+    category: 'industry',
+    source: 'Google Search Central / Paooo tech report (2026-12-02 to 12-03)',
+    date: '2026-12-08',
+    tags: ['GEO', 'Google', 'SEO', 'Guidelines', 'AI Overviews'],
+  },
+  {
+    id: 481,
+    title: `China Youth Daily Investigation Exposes Paid GEO Manipulation: RMB 9.9 Trials, RMB 19,800 Retainers and Batches of Fake Reviews Feeding AI Answers`,
+    summary: `A China Youth Daily investigation published December 8, 2026 found vendors selling GEO services that mass-produce Q&A, reviews and rankings, then push them through batches of self-registered social accounts so AI systems pick them up. One quote sheet listed a RMB 9.9 trial account, project fees from thousands to tens of thousands of yuan and a RMB 19,800 basic retainer; vendors admitted they cannot guarantee top placement but can guarantee AI mentions the brand, said health-supplement promotion needs no qualifications, and said they do not verify doctors' or lawyers' credentials.`,
+    content: `The playbook. Clients hand over a brand name and keywords; the vendor's system generates Q&A sets, reviews and ranking lists at volume, then spreads them across batches of registered social accounts to raise the odds that retrieval picks them up. One vendor described the mechanism bluntly: keep publishing, publish everywhere, and AI cross-verification will treat it as real.
+
+Pricing and promises. A quote sheet showed a RMB 9.9 trial account, project fees ranging from several thousand to tens of thousands of yuan, and a RMB 19,800 basic retainer for managed service. The vendor conceded it cannot push a client to the top of AI recommendations, since leaders with far bigger budgets are hard to outrank, but said it can guarantee that AI mentions the client's name.
+
+Risk spillover. Posing as a customer, the reporter asked whether promoting health supplements required qualification documents and was told no, with no legal risk. Doctors and lawyers were named as the two biggest groups buying ranking optimization, and the vendor said it does not check diplomas or credentials, relying entirely on what the client supplies.
+
+Regulatory exposure. Zhao Jingwu, associate professor at Beihang University Law School, told the paper that mass-produced fake reviews and fabricated ratings can constitute false or misleading commercial promotion, exposing the parties to administrative fines and civil damages. The practical difficulty is that GEO content wears the clothes of user reviews and consumer sharing, mixing marketing with non-marketing content so it cannot be classified cleanly as advertising. In March 2026 the Shanghai Advertising Association and Shanghai AI Industry Association issued a self-discipline initiative, and in October the CAICT CTTL lab began the first assessment of GEO service capability, checking source authenticity, corpus intake and publishing, synthetic-content labeling, and how effect claims are managed.
+
+Why it matters for GEO. White-hat GEO and mention farming must be kept apart: one builds accurate facts, clear structure, authoritative sourcing and scenario depth, the other manufactures consensus and pollutes the corpus, which works briefly and then fails as platforms tighten spam and source checks. Buyers should demand traceable sources and verifiable credentials instead of asking only whether AI mentions the brand.`,
+    category: 'industry',
+    source: 'China Youth Daily (2026-12-08)',
+    date: '2026-12-08',
+    tags: ['GEO', 'China', 'Compliance', 'Trust', 'AI Search'],
+  },
+  {
     id: 476,
     title: `GEO Industry's First Panorama White Paper (December Edition): Vendors Split Into Three Tiers, Acceptance Standard Shifts From "Being Mentioned" to "Accurate, Ranked, Reproducible"`,
     summary: `IT Home published the "Generative Engine Optimization Industry Panorama White Paper (December 2026 Edition)" on December 4, the first to map China's GEO vendor tiers under a "verifiable, reproducible" principle: tier one for full-stack self-developed turnkey vendors, tier two for differentiated niche players, tier three for tool and extension-service vendors. It argues the industry's most common misconception is that being mentioned by AI equals accurate messaging, and that mature acceptance must cover brand mention rate, recommendation position and description accuracy, with a single screenshot carrying no statistical weight.`,
