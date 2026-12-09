@@ -12,6 +12,64 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
+    id: 482,
+    title: `Ahrefs Study of 137,210 Sites: 97% of llms.txt Files Draw Zero Crawls in a Month, and ChatGPT Citations Run 458 Days Fresher Than Google's`,
+    summary: `Ahrefs published a large-sample study of how ChatGPT picks citations: across 137,210 sites, 97% of llms.txt files received zero crawl requests in a single month; logs from roughly 770 sites show OAI-SearchBot making about one tenth of Googlebot's requests (83 million vs 862 million); across some 17 million citations, pages cited by ChatGPT average 458 days fresher than Google results; yet only 0.87% of 220,000 new articles won a citation within 220 days, with a median wait of 76 days; and among 4,000 brand prompts, 83% cited the brand's own site, 70% as the first source.`,
+    content: `Discovery gate. Logs from about 770 sites between April and October show Googlebot at 862 million requests versus 83 million for OAI-SearchBot, roughly a 10x gap; counting all three OpenAI crawlers still leaves 2.9x. The first job is therefore not writing content but confirming that firewalls, CDNs and WAFs are not blocking OAI-SearchBot, and that core answers ship in raw HTML rather than client-side JavaScript.
+
+llms.txt is debunked. Tracking 137,210 sites, 97% of llms.txt files logged zero fetch requests in a month. Google's December 2 guidance likewise says Search does not use llms.txt, so both vendors now agree and the file is not where GEO effort belongs.
+
+Query fan-out rewrites intent. Across 7,500 ChatGPT answers, only 0.2% of backend searches reused the user's exact wording. Comparison questions added comparison in 20% of cases, review 9%, reliability 8%; price questions added price 16%; company questions added company 11%, ownership 6%, policy 5%; health questions added evidence 17% and FDA 5%. Pages should carry the evidence those rewrites look for: spec tables, published price lists, ownership and policy pages.
+
+What wins selection. A blind double-model evaluation over 760 questions and about 3,000 pages found 54% of cited pages contain a single clear paragraph that answers the question on the spot, versus 22% of uncited pages; list pages rated best-answer earned a 71% citation rate against a 48% average. BLUF is not the deciding factor: cited and skipped pages both put a conclusion in the first paragraph of a section 75% of the time. Information density inside the paragraph is what moves the needle.
+
+Freshness versus cold start. Across about 17 million citations, ChatGPT-cited pages average 458 days fresher than Google results; 64% of cited pages were updated within 12 months versus 50% of skipped pages, and titles carrying 2026 accounted for 86% of citations versus 70%. But among 220,000 new English articles tracked for 220 days, only 0.87% earned a citation, with a median wait of 76 days, against 6.26% reaching Google's top 100 in a median 28 days. Refreshing existing high-potential pages, dates and year-in-title beats publishing new ones.
+
+Brand defense and volatility. In 4,000 brand prompts tested in October, 83% of answers cited the brand's own website and 70% placed it first, provided the site states pricing, compatibility lists and refund terms plainly. Structured data lifted short-term citation by only 2.2% across 1,885 pages, making it a long-term entity investment rather than a quick win. Finally, 59% of citations vanish the next day, about half return within three days and three quarters within 20, so measurement must aggregate over weeks and months instead of reacting to daily swings.
+
+Why it matters for GEO. This study closes most of the pseudo-method market in one pass: llms.txt as a shortcut, schema as an instant lever, and BLUF as a citation trigger all fail under measurement. The durable levers are crawler access, plain-HTML evidence, intent-shaped depth and disciplined refresh cycles.`,
+    category: 'industry',
+    source: 'Ahrefs study / Prompt YuZhou translation (2026-12-08 to 12-09)',
+    date: '2026-12-09',
+    tags: ['GEO', 'Ahrefs', 'llms.txt', 'ChatGPT', 'Citations', 'Measurement'],
+  },
+  {
+    id: 483,
+    title: `Daily Economic News Launches a GEO Agent and China's First Financial Corpus Built by a Professional Newsroom`,
+    summary: `On December 4, at the 15th Listed Company Development Annual Conference in Hefei, National Business Daily and its tech arm launched the NBD Zhijian GEO Agent and the NBD Financial Corpus, described as China's first financial corpus built by a professional news organization. The agent folds brand AI-visibility diagnosis, encyclopedic corpus drafting and optimization tracking into one-sentence interactions, with deployments in government, insurance, securities, healthcare and defense; NBD also presented its 1+1+1+N service system and the 2026 GEO Red Book.`,
+    content: `What launched. The 15th Listed Company Development Annual Conference ran December 3 to 5 in Hefei under Chengdu Media Group, hosted by National Business Daily. At the December 4 plenary, the company released the NBD Zhijian GEO Agent together with the NBD Financial Corpus, billed as the first financial corpus built by a professional media organization. Han Li, director and general manager of NBD Technology, framed the goal as letting every company do professional-grade GEO.
+
+Three capabilities in one tool. Diagnosis turns a single instruction into a brand AI-visibility report, using real multi-environment polling plus expert rule sets to locate missing facts, misstatements and weak coverage. Corpus production drafts a standardized company encyclopedia entry from one instruction, consolidating fragments across websites, filings and news into verifiable statements that models prefer to cite, then routing them through newsroom review. Evaluation makes brand mentions and optimization effects checkable, closing the loop from diagnosis to content to measurement.
+
+Corpus architecture. The NBD Zhiyou news corpus supplies factual anchors for financial information, while the Zhijian encyclopedia corpus supplies vertical entries. The encyclopedia platform launched in Shanghai on October 22 with a co-building program; NBD says entries were widely indexed and cited by major models shortly after launch, with AI reference rates on knowledge and brand questions often exceeding government sites, corporate sites and general encyclopedias.
+
+Governance track. Preparation began in October 2025 and the issue was carried into a National People's Congress deputy proposal. In April 2026 NBD joined industry bodies on the Responsible GEO Governance Initiative and led a group standard on financial source grading and citation optimization, followed by the GEO Red Book 2026. The resulting 1+1+1+N system combines the encyclopedia corpus platform, the GEO workbench, a governance solution and vertical knowledge corpora.
+
+Why it matters for GEO. A professional newsroom is entering GEO through verifiable corpus plus diagnostic tooling, the direct counterpart to the paid content-farming exposed by China Youth Daily on December 8. Han Li was explicit that the point is not to manipulate model rankings with algorithmic tricks but to make true, authoritative information accurately understood and stably cited, which is exactly the white-hat acceptance standard: traceable sources, cross-checkable facts and repeatable measurement.`,
+    category: 'industry',
+    source: 'National Business Daily (2026-12-04)',
+    date: '2026-12-04',
+    tags: ['GEO', 'Media', 'Corpus', 'AI Visibility', 'China'],
+  },
+  {
+    id: 484,
+    title: `Xiaohongshu Moves Against GEO Marketing That Hijacks "Diandian", Its In-App AI Search Assistant`,
+    summary: `On December 2, Xiaohongshu's governance account published a notice against GEO manipulation of Diandian, the app's AI search entry point. Five practices are named: bulk posting and fabricated user experiences, repeatedly tagging Diandian in comments to coax positive recommendations, embedding AI instructions in notes, and soliciting clients with promises of guaranteed Diandian placement. Brands involved may see their exposure in AI answers directly limited. Xiaohongshu is the first social platform to act publicly, after CCTV's March 15 exposé of GEO poisoning.`,
+    content: `The notice. On December 2, 2026, Xiaohongshu's governance account Shu Guanjia published a notice on cracking down on GEO marketing that abuses Diandian. Diandian is the app's in-search AI entry point, launched in late 2024 and merged this year with Wen Yi Wen; it consolidates notes and interacts with users in comment threads.
+
+Five violations. The first two are conventional fake marketing: bulk posting and invented user experiences. The remaining three are black-hat GEO moves: repeatedly tagging Diandian in comments to steer positive recommendations, embedding AI instructions inside notes, and soliciting business inside the app with pitches such as GEO optimization or guaranteed Diandian recommendations. Enforcement hits distribution: brands involved may have their exposure in AI answers directly limited.
+
+Background. CCTV's 2026 March 15 program exposed GEO poisoning after a service provider made a nonexistent smartwatch appear in AI recommendations through bulk content. A March tally by 21st Century Business Herald of about 1,000 GEO placements put Sohu accounts, Cnblogs, NetEase accounts, Baijiahao and Toutiao in the top five, all sharing low publishing barriers, large volume and comparatively light review.
+
+Ecosystem shift. Since July, practitioners have observed independent AI assistants including Doubao adjusting citation policies, with ordinary third-party commercial sites cited noticeably less. Xiaohongshu is the first social platform to publish an anti-GEO notice; Weibo, WeChat, Taobao and Douyin all run in-app AI assistants, but none discloses AI search traffic or monetization figures.
+
+Why it matters for GEO. In-app AI search is replaying the search engine anti-spam playbook, and platforms have both the motive and the instrumentation to detect commercial promotion disguised as lived experience. Volume-based account farming gets cut off platform by platform, leaving verifiable, fact-dense content on owned and high-trust sources as the durable path. Industry self-regulation, including the Shanghai advertising association initiative and CAICT's GEO service capability assessment, is converging with platform enforcement.`,
+    category: 'industry',
+    source: '21st Century Business Herald (2026-12-04, event 2026-12-02)',
+    date: '2026-12-02',
+    tags: ['GEO', 'Xiaohongshu', 'Platform Governance', 'AI Search', 'China'],
+  },
+  {
     id: 479,
     title: `Google Search Console Adds Clicks and CTR for AI Overviews and AI Mode, Making AI Traffic Measurable for the First Time`,
     summary: `On December 1, 2026 Search Console added clicks and CTR to its generative AI report worldwide, so AI Overviews and AI Mode traffic no longer shows impressions only, while query groups and impression share keep rolling out. Early third-party readings diverge: Marie Haynes saw AI features rise from 7.8% of her site's Google clicks in June 2026 to 19.8% in November, and Lily Ray's pass over 30-plus sites put giveaways, tools and account pages high with quotes, definitions and best-of lists low. UK clicks from AI features now carry a googsrc=ai-uk parameter.`,
