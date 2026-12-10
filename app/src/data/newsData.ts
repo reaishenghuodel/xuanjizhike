@@ -12,6 +12,67 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
+    id: 485,
+    title: `Huawei's openJiuwen Ships an Enterprise Distributed Swarm Architecture, With Postal Savings Bank Running It in Production`,
+    summary: `On December 9 openJiuwen, the open AI agent platform built by Huawei's 2012 Labs together with its cloud, device and computing teams, released an enterprise distributed swarm architecture that extends JiuwenSwarm from single machines to clusters. It adds Ascend and Kunpeng compute affinity for KV-cache and context locality, per-user single-container and per-department container-cluster deployment, isolated skill sandboxes with API access to existing business systems, unified identity via enterprise SSO, and full-chain audit. Postal Savings Bank of China has put a swarm agent platform on this architecture into production for smart office, intelligence monitoring and risk alerts - the first enterprise production deployment of the architecture.`,
+    content: `Why single-machine swarms stall. Multi-agent task decomposition works, but enterprises need many departments, scenarios and users served at once with service continuity. Four gates block that: scale (one machine caps agent count, concurrency and task duration), cost (per-user or per-business instances idle at troughs and starve at peaks), governance (permissions, configs, resources and change logs need a single standard and full audit), and security (financial-grade identity, data isolation, skill admission and behaviour tracing). These conflict: controlling cost demands shared resources, security demands hard isolation.
+
+What the architecture does. It is not the single-machine version moved to a cloud VM but a distributed swarm networking system: access layer (JiuwenSwarm Gateway, enterprise SSO, admin and user entry), framework layer (gateway and core engine), distributed runtime layer (scheduling and execution), and system services layer (security sandbox, storage). Existing knowledge bases and skills plug in through enterprise middleware and existing SkillHub rather than being rebuilt.
+
+Compute affinity as the cost lever. The design keeps context and KV cache affinity with Ascend and Kunpeng infrastructure, easing cache invalidation from constant context refresh on long-running agents, while scheduling general and AI compute together with dynamic task priority. The vendor frames this as the main lever for cutting tokens and latency at scale.
+
+Deployment shapes. Agents run either as a personal single container or a department-shared container cluster; a unit can be one Swarm Agent or a TeamLeader with several Teammates, each member bound to its own workspace. Skills and tools are pushed down into a sandbox resource pool and executed in isolation, calling existing business services through APIs.
+
+Postal Savings Bank deployment. PSBC already had employee SSO, a self-built SkillHub and many legacy business systems. The platform connected those data, skills and services without changing existing systems or permission boundaries, letting agents call existing capabilities within authorization. Three production scenarios: smart office (meeting booking, scheduled tasks, minutes, calling custom enterprise skills), intelligence monitoring (continuous collection, analysis and multi-channel push to shorten the time from signal to awareness), and risk alerts (tracking risk signals and reaching the right people early).
+
+Governance detail worth copying. Tools and skills get unified admission and authorization, execute in isolation, and every task, collaboration and call is logged end to end - who initiated it, which agent handled it, which system was touched. Skills are listed and delisted centrally, user and group configs change dynamically, and agent configs are pushed down centrally, so departments share capacity while keeping clear permission and data boundaries.
+
+Why it matters. The interesting part is not that agents can collaborate - that was demonstrated on single machines - but that the deployment, identity, isolation and audit model matches how a bank already runs. For enterprise agent vendors, the competitive ground is shifting from model capability to whether the platform can reuse existing IAM, existing skills and existing systems without loosening any boundary.`,
+    category: 'enterprise',
+    source: 'openJiuwen release coverage (2026-12-09)',
+    date: '2026-12-09',
+    tags: ['AI Agents', 'Enterprise', 'Huawei', 'openJiuwen', 'Multi-Agent', 'Governance'],
+  },
+  {
+    id: 486,
+    title: `Ant Digital's "Agent Super Factory" Turns Business Rules into Digital Employees: 1.12 Million Charging Ports and 1,823 Pet Hospitals`,
+    summary: `A December 8 report details Ant Digital Technologies' "agent super factory" built on its Agentar platform. At Jiudian Technology, which operates in 200-plus cities, 50,000-plus communities and more than 1.12 million charging sockets, agents raised the share of service queries handled automatically from 30-40% to 70-80%, and inspection agents check fire-extinguisher pressure, wiring and passage risks from photos taken on site. Chonyu Tech's pet-hospital agent has 1,823 hospitals registered, 192 doctors with customised avatars and nearly 29,000 pet owners using it.`,
+    content: `The problem being sold. Jiudian runs two-wheeler charging across 200-plus cities, 50,000-plus communities and over 1.12 million sockets, with demand concentrated in afternoons and evenings. Calls are small - a yuan or two each, mostly scan failures, dead sockets and refunds not arriving - but high-frequency and time-bound, so staffing grew with every new batch of equipment. The company had already added phone lines and still queued at peak.
+
+What the factory actually is. Ant Digital's Agentar platform ties trusted data, industry knowledge, model services, build tools, runtime and security together. Delivery runs in three modes depending on digital maturity and business complexity: zero-code, low-code, and FDE engineers embedded on site. The unit of production is not a chatbot but a reusable set of knowledge, skills, tools and workflows mapped to a specific job.
+
+Jiudian results. Work started with customer service, retraining and correcting historical service data; automatic handling moved from 30-40% of queries to 70-80% over several iterations, with humans taking complex cases and feeding solutions back as rules. Inspection is the more interesting case: an operator photographs extinguishers, wiring, passages and equipment; the agent judges whether the photo target is right, whether extinguisher pressure is abnormal and whether wiring or passages show risk, then routes findings into work orders. Vendor-cited outcome at one Chengdu operator: assets grew from about 1 million yuan to nearly 30 million while headcount went from 3 to 5.
+
+Pet hospitals. Chonyu Tech built "Chongzhiyu" on Agentar for pet clinics and doctors: owners describe symptoms in text, voice or images, the agent asks follow-ups, flags what to watch, judges whether a visit is urgent and compiles a continuous health record so the doctor arrives with history instead of starting from zero. It is positioned explicitly as triage and service support - it does not prescribe and does not make the final diagnosis. Authoritative veterinary literature, drug-company data, university lab knowledge and frontline doctor experience form the general layer; each hospital's departments, prices, services and each doctor's specialty and cases sit in separate knowledge spaces. As of the report: 1,823 hospitals registered, 192 with customised doctor avatars, nearly 29,000 owners using it.
+
+The design lesson. Ant's framing is that the scarce input is not a model but the engineering system connecting model capability, internal knowledge and business systems, plus an evaluation and safety layer that keeps agents inside their job. The two cases also show the same boundary discipline: agents absorb repetitive, standardised work; humans keep complex complaints, on-site verification, final diagnosis and the accountability that comes with it. In Jiudian's case the 老师傅 who understand equipment are not displaced but moved from form-filling and repetitive inspection into site optimisation, load analysis and complex faults.
+
+Why it matters for agent vendors. "Thousands of agents deployed" usually means office copilots. The value here comes from agents wired into work orders, procurement and maintenance flows, with measured before-and-after numbers and an explicit statement of what the agent must hand back to a human.`,
+    category: 'enterprise',
+    source: 'Sina Finance / Bullet Finance (2026-12-08)',
+    date: '2026-12-08',
+    tags: ['AI Agents', 'Enterprise', 'Ant Digital', 'Agentar', 'Digital Employees', 'FDE'],
+  },
+  {
+    id: 487,
+    title: `People's Daily Online Launches a "People's Source" Platform to Feed Authoritative Sources into AI Answers`,
+    summary: `On December 3 People's Daily Online launched the "People's Source" partner programme and service platform, aimed at injecting authoritative sources into generative AI answers. The launch cited three failure modes: a company's patented product being attributed to a competitor in model answers, models recycling outdated regional narratives, and an April test where several models confidently cited a draft policy that did not exist. CNNIC's 2026 report puts China's generative AI users above 700 million, with 76% using assistants mainly to ask questions.`,
+    content: `What launched. People's Daily Online started the People's Source partner programme and put the People's Source service platform online on December 3, positioned as building a trusted source ecosystem for the AI era rather than as a marketing tool.
+
+Three cited failures. First, a company with a patented core product found the product attributed to a peer in several model answers - the founder's framing was that years of work had been handed to someone else inside the AI information world. Second, the newsroom's own multi-model testing found that when generating regional content, some models reused stale narrative frames and produced one-sided, label-driven or factually wrong output that ignored local industrial transformation and business-environment changes. Third, an April public test asked models a policy question about licence plates; most answered with confidence, naming start dates, pilot cities and a document title, but the repeatedly cited draft turned out not to exist and the "authoritative media" reference was a self-published article.
+
+The user base behind the problem. CNNIC's Generative AI Application Development Report (2026), released in September, puts China's generative AI users above 700 million with penetration over 50%, and 76% of users most often use it to ask questions. The first reflex for understanding something is shifting from opening a newspaper or a website to opening a chat box.
+
+Partner structure. Two tracks: source partners supplying mainstream-value corpora and authoritative facts, and model application partners - model vendors and agent developers - that ingest that corpus and the People's Source data to reduce hallucination and misattribution.
+
+Why it matters for GEO. A major newsroom is turning itself into trusted-source infrastructure for AI, which runs in the same direction as the October GEO group standards on grading content-source subjects: class-A high-trust sources cannot be manufactured by a brand, so what a brand can do is keep its own site as the factual baseline, make third-party authoritative sources agree with that baseline, and verify citations with repeatable measurement. For agencies, the room for manufacturing pseudo-consensus through bulk self-media placement shrinks further.`,
+    category: 'industry',
+    source: "People's Daily Online (2026-12-03)",
+    date: '2026-12-03',
+    tags: ['GEO', 'Trusted Sources', 'People\'s Daily', 'CNNIC', 'Hallucination', 'AI Search'],
+  },
+
+  {
     id: 482,
     title: `Ahrefs Study of 137,210 Sites: 97% of llms.txt Files Draw Zero Crawls in a Month, and ChatGPT Citations Run 458 Days Fresher Than Google's`,
     summary: `Ahrefs published a large-sample study of how ChatGPT picks citations: across 137,210 sites, 97% of llms.txt files received zero crawl requests in a single month; logs from roughly 770 sites show OAI-SearchBot making about one tenth of Googlebot's requests (83 million vs 862 million); across some 17 million citations, pages cited by ChatGPT average 458 days fresher than Google results; yet only 0.87% of 220,000 new articles won a citation within 220 days, with a median wait of 76 days; and among 4,000 brand prompts, 83% cited the brand's own site, 70% as the first source.`,
