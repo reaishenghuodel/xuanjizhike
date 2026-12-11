@@ -12,6 +12,60 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
+    id: 488,
+    title: `Google Cloud Makes Gemini Agent Generally Available and Previews Minis: Google, Anthropic and OpenAI Models Behind One Enterprise Boundary`,
+    summary: `On December 10 Google Cloud CEO Thomas Kurian opened Gemini Agent, its general-purpose work agent, to enterprises of every size after two months of early production testing, and previewed Minis - long-running sub-agents that can carry their own enterprise identity, email and Workspace account. Employees assign work from web, mobile, command line, Workspace or Slack, and agents share context, memory and skills across those surfaces. Administrators can also call Anthropic's Claude Opus 5.5 and Sonnet 5.5, plus OpenAI models due next week, inside the same security boundary - which would make Google the only hyperscaler offering all three frontier closed-model families on one enterprise AI platform.`,
+    content: `What shipped. Gemini Agent moved from limited enterprise trials in October to general availability for organisations of any size. Work is delegated from the web app, mobile, a command line, Google Workspace or Slack, and the agent keeps running multi-step tasks in the cloud with shared context, memory and skills. Teams can save a proven process as a reusable skill that colleagues run within their own permissions.
+
+Minis and the governance model. Minis are sub-agents that hold a specific job over time. A personal mini acts only for its owner and talks only to that person. A team mini gets its own enterprise identity, mailbox and Workspace account, and can only reach folders, mail threads or chat spaces explicitly shared with it. Every mini has a named human owner, actions are auditable, and sensitive steps require human approval. Both kinds are in preview and roll out over roughly ten days.
+
+Cross-system execution. Google's example: Gmail hands an urgent customer email to Gemini, which finds project status in Drive and drafts a reply for the employee to approve. The agent reaches Microsoft 365, Jira, Salesforce and ServiceNow through native integrations and MCP, previews in-place queries against Databricks and Snowflake, and uses a knowledge catalog so it understands internal data definitions and access rights.
+
+The routing caveat. Google documented automatic routing between its own models but did not publish comparable detail on when third-party models are invoked automatically or which steps they take over. The multi-vendor claim is real at the access-control layer; the orchestration layer is still opaque.
+
+Why it matters. Three things change for anyone selling AI operations. First, agent-mediated access becomes a second entry point alongside AI search: if an agent can query a system, the brand's facts have to be callable, not just citable. Second, identity and audit are now table stakes - a sub-agent with its own mailbox needs an owner and a log. Third, single-vendor lock-in is being priced out at the platform layer, which means model choice becomes a routing and cost decision rather than a procurement decision.`,
+    category: 'enterprise',
+    source: 'InfoQ (2026-12-10)',
+    date: '2026-12-10',
+    tags: ['AI Agents', 'Enterprise', 'Google Cloud', 'Gemini', 'MCP', 'Governance'],
+  },
+  {
+    id: 489,
+    title: `Baidu Cloud's Five-Level Agent Maturity Model and Ant Digital's Star Wave 2.0 Both Sell Delivery Capacity, Not Model Capability`,
+    summary: `At its agent conference in Guangzhou on December 10, Baidu Cloud published a five-level enterprise agent maturity model - L1 personal assistance, L2 task delegation, L3 process closure, L4 scale operations, L5 continuous evolution - and said Baidu Dazi's enterprise customer count grew sixfold quarter over quarter and 2.5x in the past month, covering more than 70 industries with 250-plus plugins. The same day Ant Digital upgraded its Star Wave plan to 2.0, opening its agent factory and FDE method with a nine-figure resource package; a year in, more than 100 partners have delivered nearly 1,000 AI projects across 38 industries.`,
+    content: `Baidu's ladder. L1 is personal assistance, L2 is task delegation, L3 is process closure, L4 is scale operations and L5 is continuous evolution. Baidu's argument is that each step up requires deeper integration with enterprise knowledge, context and systems, which is why it distinguishes a general agent from an "industry agent". Dazi is positioned as a single task-centric entry point into enterprise systems, with an upgraded knowledge-engineering layer, enterprise dashboards and an Agent API for scale operations plus isolation and audit controls.
+
+The numbers Baidu published. Enterprise customers up sixfold quarter over quarter and 2.5x in the last month, more than 70 industries served, over 250 professional plugins and 140-plus skills, and under 10 minutes average per task on a 100-task long-horizon enterprise benchmark. Dazi was also named first-ranked bid candidate in four procurement projects, including Everbright Sun Life and CITIC Securities.
+
+Ant Digital's version. Star Wave 2.0 opens the agent factory - an Agent Infra layer for producing and managing agents at industrial scale - plus the FDE (forward-deployed engineer) method, backed by a nine-figure resource package. Ant claims the factory compresses launch cycles from months to hours for standardised work. Cited cases: a seven-agent power-trading team at Jiangsu Linyang Zhihui with 5x+ efficiency and 20%+ revenue lift at renewable plants, and a Hangzhou Bank specialist agent team that raised clients per relationship manager from 200 to as many as 1,000.
+
+The pattern. Both vendors are answering the same objection - "we built hundreds of agents, now what" - and both answers are about industrialising production and embedding agents in existing systems rather than about model quality. Baidu sells a maturity ladder with a governance story at L4; Ant sells a factory plus engineers on site.
+
+What to watch. Maturity models are marketing artefacts until customers can be audited against them. The measurable claim in both announcements is cycle time and headcount economics, not answer quality, which tells you where the buying criteria have moved.`,
+    category: 'enterprise',
+    source: 'China Daily (2026-12-10), Eastmoney / China Fortune Net (2026-12-10)',
+    date: '2026-12-10',
+    tags: ['AI Agents', 'Enterprise', 'Baidu', 'Ant Digital', 'Agent Factory', 'FDE'],
+  },
+  {
+    id: 490,
+    title: `Gartner: 71% of Enterprises Plan Agentic AI Within a Year, 21% Have the Governance, 13% Report Real Value`,
+    summary: `A December 10 report cites Gartner survey data showing 71% of enterprises intend to deploy agentic AI in the next 12 months while only 21% have the governance capability to manage it, alongside a separate poll of 2,002 CIOs and technology executives in which just 13% said their company had obtained significant or transformative value from AI. Volcengine's agent competition supplies the counter-evidence: Feihe cut weekly production scheduling from 4 hours to 8 minutes, Xpeng cut new-model capacity risk screening from 2 days to 10 minutes, and Laiyifen runs 500-plus agents with 200 in production.`,
+    content: `The gap in numbers. Gartner: 71% plan to deploy agentic AI within 12 months, 21% have the governance capability. A separate survey of 2,002 CIOs and technology executives: 13% report significant or transformative value from AI. Read together, the constraint is not model capability but whether an organisation can hand work to an agent and still account for it.
+
+Where agents actually landed. Feihe's weekly production scheduling - splitting semi-finished goods, sequencing lines, respecting allergen and specification rules - went from 4 hours to 8 minutes, with monthly manual effort down from 20 hours to 1. Milk collection from 18 farms and about 1,000 tonnes a day: scheduling from 3 hours to minutes, trucks down 30% and transport mileage down 53%. Membrane-cleaning agent: cleaning agent cost per cycle from about RMB 6,000 to 4,000, more than RMB 500,000 a year saved plus 144,000 tonnes of water, and an estimated RMB 3 million a year from longer membrane life.
+
+Xpeng and the banks. Xpeng's supply-chain quality platform ingests data across five systems for 3,000-plus active suppliers and 20,000-plus materials, scores 78 risk factors and pushes disposition advice to owners via Feishu; 800-plus suppliers are covered and new-model capacity risk screening dropped from 2 days to 10 minutes. Nanjing Bank's "Lingxi / Guangnian 2.0" agent aggregates data across systems to prepare pre-visit marketing plans, covering corporate, wealth, personal-loan and international business lines with about 85% task completion in trial.
+
+Scale claims worth scrutinising. Laiyifen has created 500-plus agents with 200-plus in production across store inspection, replenishment and approvals, and AI inspection covers nearly 3,000 stores. Feihe's platform counts 145 developers and 436 agents. Anta's cross-border returns agent creates 1,000-plus return orders a month inside ERP. None of these figures prove production-grade quality; they show where the org chart is moving.
+
+Why it matters. The pattern in the successful cases is consistent: data is available, the process closes, the outcome is quantifiable, and the agent sits inside the existing system rather than beside it. That is also the honest sales frame for agent and GEO vendors - sell a verifiable workflow outcome with a before-and-after number, not an agent count.`,
+    category: 'industry',
+    source: '21st Century Business Herald via Sina Finance (2026-12-10)',
+    date: '2026-12-10',
+    tags: ['AI Agents', 'Enterprise', 'Gartner', 'Governance', 'Volcengine', 'ROI'],
+  },
+  {
     id: 485,
     title: `Huawei's openJiuwen Ships an Enterprise Distributed Swarm Architecture, With Postal Savings Bank Running It in Production`,
     summary: `On December 9 openJiuwen, the open AI agent platform built by Huawei's 2012 Labs together with its cloud, device and computing teams, released an enterprise distributed swarm architecture that extends JiuwenSwarm from single machines to clusters. It adds Ascend and Kunpeng compute affinity for KV-cache and context locality, per-user single-container and per-department container-cluster deployment, isolated skill sandboxes with API access to existing business systems, unified identity via enterprise SSO, and full-chain audit. Postal Savings Bank of China has put a swarm agent platform on this architecture into production for smart office, intelligence monitoring and risk alerts - the first enterprise production deployment of the architecture.`,
