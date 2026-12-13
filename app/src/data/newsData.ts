@@ -12,6 +12,60 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
+    id: 491,
+    title: `Shandong Digital Culture Group Hosts a Mainstream-Media GEO Seminar: Tianqiong GEO's Five Modules and a 30-Billion-Record Cultural Corpus`,
+    summary: `On December 11 the Shandong Digital Culture Group and News Frontline magazine co-hosted a GEO seminar in Jinan, with the All-China Journalists Association, central and local newsrooms, universities and industry associations attending. The disclosed base: its cultural data labeling and trading platforms aggregate more than 30 billion records; a mainstream-values corpus and China's first mainstream cultural corpus were built with People's Daily Online; over 10 vertical policy corpora and more than 40 high-quality datasets are live, with 300,000 Q&A pairs and 50 million base documents. The group launched the Tianqiong GEO brand in November 2026 with five modules - information-base construction, intelligent diagnosis, knowledge-asset building, authoritative channel building and continuous monitoring - and is building a Tianqiong encyclopedia corpus platform with Alibaba Cloud plus a trusted-knowledge ecosystem with Baidu Baike.`,
+    content: `The framing. The seminar's question was not how to win exposure inside AI answers but how authoritative content moves from being retrievable to being trusted and cited. Participants argued that information entry points are migrating to large models faster than expected, and that authoritative outlets lose their visibility the moment their content cannot be crawled, parsed or trusted.
+
+The corpus numbers. Shandong's cultural data labeling and trading platforms aggregate more than 30 billion records. A mainstream-values corpus and China's first mainstream cultural corpus were built jointly with People's Daily Online. The group reports more than 10 vertical policy corpora, more than 40 high-quality datasets, 300,000 Q&A pairs and 50 million base documents online. The point is not volume but traceability: every corpus item is expected to be attributable, rights-cleared and refreshable.
+
+The product shape. Tianqiong GEO, launched in November 2026, splits the work into five modules - information-base construction, intelligent diagnosis and analysis, knowledge-asset building, authoritative channel building, and continuous dynamic monitoring. That maps onto one chain: do trusted facts exist, can a model parse them, where are they distributed, and is the effect measurable over time.
+
+The partnerships. An agreement with Alibaba Cloud covers a Tianqiong encyclopedia corpus platform and a trusted-source system for GEO; a separate collaboration with Baidu Baike aims at standardizing how authoritative knowledge flows and gets cited at scale. Provincial state-owned media are therefore moving from content supplier to source-layer infrastructure.
+
+Why it matters. When state-backed cultural groups enter GEO, acceptance criteria shift from impressions and mention rates toward verifiable corpora and continuous monitoring. Vendors quoting only visibility gains will struggle in these procurements; deliverable lists need rights clearance, refresh cadence and re-audit mechanisms.`,
+    category: 'industry',
+    source: 'Qilu Evening News / Qianyi (2026-12-11)',
+    date: '2026-12-11',
+    tags: ['GEO', 'Trusted Sources', 'Mainstream Media', 'China', 'Standards'],
+  },
+  {
+    id: 492,
+    title: `Multimodal GEO Reality Check: AI Engines Read Subtitles, OCR, Keyframes and Metadata, Not the Pixels Themselves`,
+    summary: `A recurring misconception in multimodal GEO is that better-looking video and sharper images earn AI recommendations. Vendor technical write-ups describe a different pipeline: video is segmented and images are tiled into a shared vector space, and what actually drives retrieval and citation is the attached text layer - filenames, alt text, subtitles, OCR output, keyframe captions and page context. Visual assets without that layer behave like a black box. Platform-published monitoring figures from SheepGeo and GEO database site geoviku claim roughly 92.7% multimodal parsing coverage across mainstream engines, a ~75% rise in citation weight for multimodal assets versus 2024, and 210%+ annual growth in visual queries; they put a basic program at 8-12 person-hours a month, with citation changes visible in 4-8 weeks and 35-50% traffic growth in three months (70%+ for visually-driven categories). These are vendor self-reported numbers, not independently audited.`,
+    content: `The mechanism. Multimodal retrieval is not image recognition. Video is cut into segments and images into tiles, then mapped into one high-dimensional vector space; one cited example segments video into roughly 15-second clips and encodes images by pixel blocks, with retrieval blending about 70% vector similarity and 30% keyword matching. What decides whether a clip is retrievable is the surrounding text.
+
+Why good video stays invisible. Missing subtitles, missing structured metadata and inconsistent facts between page copy, images and video mean the asset never enters the candidate set. Production quality and view counts do not compensate.
+
+A practical order of work. Give core images semantic filenames and accurate alt text; add full transcripts and summaries to video; caption keyframes; keep the same number identical across page, image and video; add Organization, Product and FAQ structured markup; start with the top 20 high-intent pages rather than the whole site.
+
+The cost and effect ranges. The vendor figures put a basic program at 8-12 person-hours a month, with citation movement at 4-8 weeks and 35-50% traffic growth in three months, 70%+ for e-commerce, home and beauty. Given how much these ranges depend on baseline, category and algorithm churn, treat them as estimates and never as commitments.
+
+The measurement angle. Multimodal assets deserve their own scorecard: alt-text coverage, transcript completeness, structured-markup hit rate, and the count of fact mismatches across formats. All four are auditable, which makes them better monthly acceptance items than another batch of articles.`,
+    category: 'industry',
+    source: 'SheepGeo, GEO Wiki industry notes (2026-12, vendor-reported)',
+    date: '2026-12-12',
+    tags: ['GEO', 'Multimodal', 'Video', 'Metadata', 'Measurement'],
+  },
+  {
+    id: 493,
+    title: `Sierra Launches Unity: Agent Definitions Become Files in Enterprise Git, With Two-Way Sync Between No-Code Studio and Codex or Claude Code`,
+    summary: `On December 11 Sierra released Unity, a harness-first collaboration layer that turns every agent into a conventional folder of files: AGENTS.md explaining the agent to any harness, Journeys for business use cases, Tools for callable actions and systems, Knowledge bases, and Simulations as test conversations, plus Sierra-authored skills. Edits in Agent Studio become a commit on the same branch as an engineer's change in Codex, so business and code changes are reviewed together. Agent changes ride existing CI/CD, with Simulations failing the build like a broken unit test, and domain owners approving changes to authentication, escalations or outbound campaigns. Unity is in early access with more than 15 companies across banking, healthcare, telecom, travel and retail.`,
+    content: `The new user type. Software has been designed for people (a UI) and for software (an API). Agents are a third user, and neither interface gives them the context to understand and safely modify an application - where a policy is defined matters as much as the call that updates it.
+
+What a Unity agent folder contains. AGENTS.md tells any harness what the agent does, how the folder is organized and what to run after a change. Journeys hold the business scenarios, Tools the actions and external systems, Knowledge bases the reference material, and Simulations the test conversations that verify behavior. Sierra also ships its own skills so any harness builds and tests the agent the way Sierra does.
+
+Governance. Agent Studio stays in sync with the Git repository, so a business edit lands as a commit next to code. Because every change is a commit, existing security scans, compliance checks, branch protections, audit trail and rollback apply unchanged. Simulations run in CI, and changes route to the right approver - compliance for authentication, CX for escalations, sales for outbound - alongside Agent Checks and staged rollouts.
+
+The limits. Sierra states plainly that Unity is early access and that most incumbent software will not be rebuilt this way for years, which is why Browser Tasks exists: an agent operates the old order, billing and account screens the way staff do.
+
+Why it matters for AI visibility. Brands now reach AI through two doors: being cited inside AI search, and being callable when an agent executes work. The second depends on structured facts, explicit permissions and auditable actions. Optimizing web copy alone does not cover the agent-facing surface, which makes a callable source of truth a reasonable 2027 investment.`,
+    category: 'enterprise',
+    source: 'Sierra official blog (2026-12-11)',
+    date: '2026-12-11',
+    tags: ['AI Agents', 'Enterprise', 'GEO', 'Git', 'Governance'],
+  },
+  {
     id: 488,
     title: `Google Cloud Makes Gemini Agent Generally Available and Previews Minis: Google, Anthropic and OpenAI Models Behind One Enterprise Boundary`,
     summary: `On December 10 Google Cloud CEO Thomas Kurian opened Gemini Agent, its general-purpose work agent, to enterprises of every size after two months of early production testing, and previewed Minis - long-running sub-agents that can carry their own enterprise identity, email and Workspace account. Employees assign work from web, mobile, command line, Workspace or Slack, and agents share context, memory and skills across those surfaces. Administrators can also call Anthropic's Claude Opus 5.5 and Sonnet 5.5, plus OpenAI models due next week, inside the same security boundary - which would make Google the only hyperscaler offering all three frontier closed-model families on one enterprise AI platform.`,
