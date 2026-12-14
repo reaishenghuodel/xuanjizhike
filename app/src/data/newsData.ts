@@ -12,6 +12,62 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
+    id: 494,
+    title: `China Entrepreneur Magazine and Sepai Tech Host a Beijing Seminar on Brand Globalization in the AI Era: GEO Reaches the Main Stage, With an Overseas Product Suite and the SEPilot Agent Platform`,
+    summary: `On 13 December, from 14:00 to 18:00, a themed seminar at the China Entrepreneur Influential Entrepreneurs Annual Meeting in Beijing's Guomao Hotel took "Brand Globalization in the AI Era - a Sustainable Path for the GEO Industry" as its subject, co-hosted by China Entrepreneur magazine and Zhejiang Sepai Data Technology. The agenda covered the industrial evolution and governance of generative engine marketing, the rules the industry needs to scale, and how generative search is reshaping brand discovery. A 15:30-16:05 session was set aside for Sepai to share GEO case studies and launch an overseas product and service system, backed by its in-house SEPilot Agent decision platform and an overseas GEO and digital marketing team of more than 40 people. Details follow the public pre-event agenda; final launch content rests with the organizers.`,
+    content: `The setting. This was not a vendor-run webinar. GEO entered the programme of a mainstream entrepreneurs' annual meeting, framed as "a sustainable path for the GEO industry". When the topic moves from marketing channels to a governance-and-rules agenda, buyers have stopped asking whether GEO is worth doing and started asking how to do it in a way that survives audits.
+
+The three agenda tracks. Industrial evolution and governance of generative engine marketing first, then the rules needed for scale, then how generative search rewrites brand discovery. The ordering matters: governance and rules lead, growth follows. That tracks the 2026 regulatory rhythm in China, where the China Advertising Association published three GEO group standards in October and CCTV's 15 March programme exposed black-hat GEO operations.
+
+The launch slot. Sepai was scheduled to present GEO case studies and launch an overseas product and service system between 15:30 and 16:05. Two verifiable components back it: an in-house SEPilot Agent decision platform and an overseas GEO plus digital marketing team of more than 40 people. One is tooling, the other is delivery capacity - most Chinese GEO vendors can monitor overseas platforms but cannot execute on them.
+
+The remaining agenda. Consumer-brand generative search campaigns, first-mover advantage for global brands, and "AI agents and the commercial service entry point". Putting agents next to commercial entry points concedes a second front: brands now need to be cited by the model and callable by the agent that compares and buys.
+
+What it means for vendors. Overseas GEO is turning from an add-on into its own delivery line. A quote for that work has to state language coverage, target surfaces (Google AI Overviews, ChatGPT, Perplexity, Gemini), monitoring cadence and a reproducible method. Domestic mention-rate experience cannot be used to promise overseas outcomes - the source ecosystems differ completely, from official-site weighting and encyclopedias to Reddit and vertical trade media.`,
+    category: 'industry',
+    source: 'Sepai Tech official site (2026-12-04, updated 2026-12-10; event 2026-12-13)',
+    date: '2026-12-13',
+    tags: ['GEO', 'Brand Globalization', 'Overseas Marketing', 'Agents', 'China'],
+  },
+  {
+    id: 495,
+    title: `GEO Reproduction Study Reverses Common Advice: Mechanical Citations Add Zero Lift, Nearly 90% of Citation Failures Are Technical or Intent Mismatch, and a 5% Page Fix Lifts GPT-4.1-mini Citations from 56.6% to 79.5%`,
+    summary: `A GEO reproduction study published on 7 December reached conclusions opposite to the usual optimisation playbook: mechanically adding citations now yields zero gain, and nearly 90% of AI citation failures trace to technical accessibility barriers or search-intent mismatch. The team's AgentGEO diagnostic compared pages that were not cited against cited competitors and changed on average only 5% of page content, raising citation rates in 9 of 10 categories: GPT-4.1-mini from 56.6% to 79.5%, GPT-4.1 from 77.0% to 84.7%, Claude Haiku 4.5 from 42.4% to 54.8%. A generic rewrite touching roughly five times more content cut citation rates in half the categories. Cleaning noisy HTML produced the largest single gain, from 38.1% to 67.2%. The experiments ran in simulated search and ChatGPT Search, not Google AI Overviews.`,
+    content: `First, the debunk. Articles that bolt on citations and authoritative-sounding phrases produced a 0% gain in the reproduction. Models are no longer fooled by content that merely looks sourced. What works is content that can be crawled, parsed, and matched to the actual question.
+
+Where failures actually come from. Nearly 90% of citation failures were technical accessibility barriers - pages blocked, unrendered, behind logins or robots rules - or intent mismatch, where the page answers a different question. For most projects the first move is crawler logs, HTML structure and topic granularity, not copywriting.
+
+Fix narrowly. AgentGEO compared uncited pages with cited competitors to find the gap, then changed about 5% of content and improved 9 of 10 categories. A generic rewrite touching five times more content made citation rates fall in half the categories. Directed repair beats site-wide rewriting.
+
+Technical hygiene first. Structural clean-up of noisy, complex HTML produced the biggest jump of all, 38.1% to 67.2%. For old sites with template bloat, removing inline scripts, duplicated navigation, hidden text and malformed markup does more than publishing ten more articles.
+
+Two measurement rules from Zurich. At Search Central Live on 4 December, Google disclosed that average AI Mode queries are now three times longer than traditional search and that about one in five searches uses voice, image or a document. AI impressions count only when links appear in the viewport by default, the trend chart deduplicates by site while the detail table counts per page, so summing the two never reconciles. Client reporting has to state which is which.
+
+Boundaries. The study ran in simulated search and ChatGPT Search, not AI Overviews. Against high-authority domains such as Coursera, the model still prefers the stronger domain reputation, so page-level work has a ceiling. Promise a higher probability of citation, never a guaranteed one.`,
+    category: 'industry',
+    source: 'Jindouyun global AI search weekly (2026-12-08, citing Search Central Live Zurich 2026-12-04 and the AgentGEO study 2026-12-07)',
+    date: '2026-12-08',
+    tags: ['GEO', 'Research', 'Citations', 'Technical SEO', 'Measurement'],
+  },
+  {
+    id: 496,
+    title: `AI Ads Sit Beside the Answer, Not Inside It: Yuanbao Search Has Had a Labelled Ad Zone Since November, Baidu's AI-Native Marketing Revenue Fell 15% to 2.4 Billion Yuan, Doubao Denies Paid Recommendations`,
+    summary: `A review of public information published on 7 December maps where Chinese AI advertising actually stands. Tencent's Yuanbao Search launched on 11 November with a separately labelled, collapsible "related ads" block. Baidu already books AI-native marketing services revenue, 2.4 billion yuan in Q3 2026, down 15% year on year. Doubao has not opened ads and says merchants cannot pay to influence recommendations, charging only post-sale channel fees such as roughly 12% on hotel bookings completed through it. Qwen is tied to Taobao commerce and Quark keeps search ad-free. DeepSeek earns mainly from API calls and Kimi from subscriptions, with no ad plans. Asked the same question about which Chinese assistant would open an AI ad backend first, Perplexity, ChatGPT, Gemini and Copilot gave four different answers.`,
+    content: `What has already happened. Yuanbao Search shipped with a labelled, collapsible ad block on 11 November, and Baidu already reports AI-native marketing services revenue of 2.4 billion yuan in Q3 2026, down 15% year on year. Chinese AI advertising is not imminent; it is already sitting beside the answer.
+
+The explicit denial. Doubao says merchants cannot pay to influence recommendations and charges only after a sale, for example roughly 12% on hotel bookings completed through the assistant. For brands that means position inside Doubao still has to be earned through content and supply, not bought.
+
+The platforms not selling. Qwen monetises through Taobao commerce, Quark through memberships in cloud storage, scanning and study tools while keeping search ad-free, DeepSeek mainly through API calls and Kimi through subscriptions. On those surfaces brand visibility has exactly one route: being cited and recommended.
+
+An accidental piece of evidence. The author asked Perplexity, ChatGPT, Gemini and Copilot which Chinese assistant would open an AI ad backend first. They answered Quark, Doubao with Baidu close behind, Baidu, and Doubao respectively - four answers to one question. That divergence is the argument for multi-engine monitoring: a single engine will turn an accident into a trend.
+
+Rules and what to do. Under China's internet advertising rules, ads must be identifiable and paid rankings must be marked as advertising, so ads stay beside the answer rather than inside it. The practical order is: harden official sites, encyclopedias, WeChat accounts and trade media first, record a baseline of AI visibility per platform, then prepare Baidu and Ocean Engine accounts so paid AI tests are available if they open. Treat any offer to "pay now to be recommended by AI" as a red flag.`,
+    category: 'industry',
+    source: 'Dekuple China (2026-12-07, aggregating public reports and earnings)',
+    date: '2026-12-07',
+    tags: ['AI Advertising', 'Business Model', 'Yuanbao', 'Baidu', 'Doubao', 'GEO'],
+  },
+  {
     id: 491,
     title: `Shandong Digital Culture Group Hosts a Mainstream-Media GEO Seminar: Tianqiong GEO's Five Modules and a 30-Billion-Record Cultural Corpus`,
     summary: `On December 11 the Shandong Digital Culture Group and News Frontline magazine co-hosted a GEO seminar in Jinan, with the All-China Journalists Association, central and local newsrooms, universities and industry associations attending. The disclosed base: its cultural data labeling and trading platforms aggregate more than 30 billion records; a mainstream-values corpus and China's first mainstream cultural corpus were built with People's Daily Online; over 10 vertical policy corpora and more than 40 high-quality datasets are live, with 300,000 Q&A pairs and 50 million base documents. The group launched the Tianqiong GEO brand in November 2026 with five modules - information-base construction, intelligent diagnosis, knowledge-asset building, authoritative channel building and continuous monitoring - and is building a Tianqiong encyclopedia corpus platform with Alibaba Cloud plus a trusted-knowledge ecosystem with Baidu Baike.`,
