@@ -12,6 +12,64 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
+    id: 497,
+    title: `YouTube Is the Most-Cited Domain in Google's AI Answers: It Appears in 37.2% of AI Overviews Answers That Cite a Source, While ChatGPT Cites It in 0.13% and Ranks It 361st`,
+    summary: `A Profound study published on 24 November, covering US English prompts from August to October 2026 across six AI platforms and more than 3.7 million cited domains, found YouTube appeared in 37.19% of Google AI Overviews answers that cite at least one source and in 27.42% of AI Mode answers, first on both. It appeared in 3.51% of Perplexity answers, 1.60% of Gemini, 0.78% of Claude and 0.13% of ChatGPT answers, where it ranked 361st. In a separate 11-18 November count, 69.3% of long-form videos cited by Google's three AI experiences had fewer than 10,000 lifetime views. The study disclosed no sample sizes and says the data does not prove that changing a title lifts citations.`,
+    content: `The measurement. Six AI platforms, US English prompts, August to October 2026, more than 3.7 million cited domains. YouTube appeared in 37.19% of AI Overviews answers that cite at least one source and in 27.42% of AI Mode answers - first place on both. Its share of all citations was 8.75% and 7.68%.
+
+Platform spread is enormous. The same video asset appears in 3.51% of Perplexity answers with sources, 1.60% of Gemini, 0.78% of Claude and just 0.13% of ChatGPT, where YouTube ranks 361st. The gap between the top and bottom surface is roughly 280x. Monitoring one engine says almost nothing about the others.
+
+Low view counts do not block citation. Among long-form videos cited by AI Overviews, AI Mode and Gemini, 69.3% had fewer than 10,000 lifetime views and 37.6% had fewer than 1,000. Among videos cited by ChatGPT, only 27.4% were under 10,000 views. Citation tracks whether content matches the question and whether subtitles and descriptions can be parsed, not channel size.
+
+Limits. No counts of prompts, answers or videos were disclosed. The authors state the data does not show that low-view videos are more likely to be cited, nor that retitling a video will earn citations.
+
+What it means for GEO delivery. Video is a separate source layer for AI answers. Beyond the official site, three things matter: put transcripts and subtitles in crawlable text, write titles as question plus subject, and structure descriptions with citable facts (timeline, figures, sources). Report YouTube citations as their own line instead of counting only owned pages.
+
+Do not port conclusions across platforms. Google leans heavily on YouTube; ChatGPT barely cites it. Selling ChatGPT visibility on the strength of Google patterns is the fastest way to be wrong in a client review.`,
+    category: 'industry',
+    source: 'Profound study (2026-11-24); Wisevoter report (2026-12-14)',
+    date: '2026-12-14',
+    tags: ['GEO', 'Video', 'AI Overviews', 'Citations', 'Measurement'],
+  },
+  {
+    id: 498,
+    title: `WPP Media Forecasts Generative Search Advertising at $9.8B in 2026 and $22.9B in 2027, Passing $120B by 2030; ChatGPT Ads Reach a $1B Annualized Run Rate With 100,000+ Advertisers in Under 200 Days`,
+    summary: `WPP Media's year-end This Year Next Year forecast, published on 7 December, puts global ad revenue from generative search at $9.8 billion in 2026 and $22.9 billion in 2027, passing $120 billion by 2030. The line covers paid placements inside AI-generated search experiences and standalone chatbots; AI shopping assistants that keep the sale and the ad money inside a retailer count as commerce. OpenAI said ChatGPT ads reached a $1 billion annualized run rate with more than 100,000 advertisers in under 200 days. Google confirmed in early December that exact and phrase match Search ads now serve inside AI Overviews and AI Mode, GA4 added a Generative AI report on 10 December, the Search Console API gained a generativeAi scope on 9 December, and ad platform KNOREX said on 11 December that five clients are testing automated ad buying over MCP.`,
+    content: `Where the money is going. WPP Media broke generative search advertising out as its own line in the 7 December year-end forecast: $9.8 billion in 2026, $22.9 billion in 2027 and more than $120 billion by 2030. The definition matters - it counts paid placements inside AI-generated search experiences and standalone chatbots, while AI shopping assistants that keep the transaction and the ad money inside a retailer are booked as commerce.
+
+Buyers are already spending. OpenAI said ChatGPT ads hit a $1 billion annualized revenue run rate and more than 100,000 advertisers less than 200 days after launch. Google confirmed in early December that exact and phrase match Search ads now serve inside AI Overviews and AI Mode, and advertisers cannot target or exclude AI placements separately.
+
+Attribution is catching up. GA4 shipped a Search Generative AI report on 10 December that separates organic visits and clicks from AI Overviews and AI Mode once Search Console is linked. The Search Console API added an optional generativeAi scope on 9 December, and Search Console itself added clicks and CTR for AI features on 1 December. The excuse that GEO cannot be measured is expiring.
+
+Agents start buying media. KNOREX said on 11 December that five clients entered testing of automated ad buying through an MCP server, with general availability planned after December and compatibility with ChatGPT and Claude. The buying interface moves from a human in an ad console to an agent calling an endpoint.
+
+Keep three budgets apart. Organic citation (GEO and content), paid placement (AI ad slots) and agent invocation (MCP) are three separate lines. Collapsing them into one AI exposure number makes budget decisions impossible.
+
+Reporting rules. Organic AI click-through rate cannot be used to infer paid CPC or ROAS; Google says the measurement bases differ. Search Console's AI data stops at query groups and impression-share bands, with no individual queries.`,
+    category: 'industry',
+    source: 'Forbes (2026-12-14), citing WPP Media forecast (2026-12-07); Google Search Central and Google Analytics release notes (December 2026); Morketing daily brief (2026-12-14)',
+    date: '2026-12-14',
+    tags: ['GEO', 'AI Advertising', 'Attribution', 'ChatGPT', 'Google'],
+  },
+  {
+    id: 499,
+    title: `KPMG Finds 88% of Enterprises Have Embedded Agents but Only 24% Realize ROI; IDC Puts Unquantifiable ROI as the Top Scaling Barrier at 52%, Ahead of Model Capability and Talent`,
+    summary: `A KPMG 2026 global technology report found 88% of surveyed enterprises have integrated agents into their systems, but only 24% realize a return on investment. IDC's China survey puts ROI hard to quantify as the top barrier to scaling agents at 52%, well ahead of model limitations, immature agent infrastructure, talent gaps and internal change resistance. At its 11 December agent event, Volcano Engine cited 111 companies across 13 industries and more than 10,000 agent cases, including Xpeng running roughly 5,000 agents for 2,000 active users, Feihe cutting milk-tanker scheduling from about three hours to minutes with 30% fewer trucks and 53% fewer transport kilometres, and Bank of Nanjing reporting an 85% task completion rate in trial.`,
+    content: `The gap between deployment and return. KPMG's 2026 global technology report found 88% of surveyed enterprises have integrated agents into their systems while only 24% report a return on investment. IDC's China survey puts ROI hard to quantify as the top obstacle to scaling at 52%, ahead of model capability, immature agent infrastructure, talent shortages and organisational resistance.
+
+The cost base is different from chat. Simple knowledge-base Q&A and short workflows are cheap. Complex tasks call models and tools repeatedly, and multi-agent setups multiply those calls; harness-style agents with autonomous planning loops can run costs past what a business can absorb. Vendors and buyers are converging on token accounting, per-task cost and run traces as the unit of evaluation rather than licence counts.
+
+Where returns are documented. IDC's case set shows clear rules and repeated steps produce measurable numbers: Tencent Cloud with Zhaogang cut quote comparison from about an hour to minutes and lifted quoting efficiency 10 to 20 times; an electronics distributor cut an order team from about 20 people to one supervisor; Feihe's dispatch agent cut scheduling from about three hours to minutes; a global beauty group shortened a decision cycle from five days to under one. Volcano Engine's 11 December event cited 111 companies and more than 10,000 agent cases, with Xpeng reporting about 5,000 agents and 2,000 active users and Bank of Nanjing an 85% task completion rate in trial.
+
+Two ledgers, three levels. IDC recommends tracking a business ledger (time saved, headcount, accuracy, conversion, risk detection) alongside a capability ledger (data, knowledge, systems, governance readiness), reviewed at task, department and organisation level. Vendors that sell only model capability increasingly lose to those that sell delivery capacity and measurable outcomes.
+
+For buyers. Start with high-frequency, well-defined, data-ready work; define who checks the output and how success is measured before go-live; and budget for ongoing operations, not just build. For vendors, an ROI template with baseline, post-launch measurement and cost per task is now part of the sales asset.`,
+    category: 'industry',
+    source: 'Economic Information Daily / Xinhua (2026-11-14); IDC China (2026-09-15); Sina Finance (2026-12-11)',
+    date: '2026-12-11',
+    tags: ['Agents', 'Enterprise AI', 'ROI', 'Adoption', 'China'],
+  },
+  {
     id: 494,
     title: `China Entrepreneur Magazine and Sepai Tech Host a Beijing Seminar on Brand Globalization in the AI Era: GEO Reaches the Main Stage, With an Overseas Product Suite and the SEPilot Agent Platform`,
     summary: `On 13 December, from 14:00 to 18:00, a themed seminar at the China Entrepreneur Influential Entrepreneurs Annual Meeting in Beijing's Guomao Hotel took "Brand Globalization in the AI Era - a Sustainable Path for the GEO Industry" as its subject, co-hosted by China Entrepreneur magazine and Zhejiang Sepai Data Technology. The agenda covered the industrial evolution and governance of generative engine marketing, the rules the industry needs to scale, and how generative search is reshaping brand discovery. A 15:30-16:05 session was set aside for Sepai to share GEO case studies and launch an overseas product and service system, backed by its in-house SEPilot Agent decision platform and an overseas GEO and digital marketing team of more than 40 people. Details follow the public pre-event agenda; final launch content rests with the organizers.`,
