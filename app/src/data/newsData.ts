@@ -12,6 +12,64 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
+    id: 500,
+    title: `DeepSeek Releases V4.1-Flash-1214 Trained Jointly on Nvidia GPUs and Huawei Ascend 950DT, Open-Sources It Under MIT With Parallel Tool Calling and Stronger Computer-Use Scores`,
+    summary: `On 14 December DeepSeek released V4.1-Flash-1214, saying it was trained jointly on Nvidia GPUs and Huawei Ascend 950DT. The update is live on the web app, mobile app and API under the same deepseek-flash model name with unchanged pricing, and code and weights are published on Hugging Face and ModelScope under the MIT licence. DeepSeek says parallel tool calling cuts time spent waiting for tool returns and improves the performance-versus-wall-clock frontier: Terminal-Bench 4.1 scores 61.1, Terminal-Bench Science 0.1 46.5, SWE-sweep 13.1, OSWorld V2.1 83.3 on an 82-task offline subset, and THU-ResearchMath 65.7. The company says the model rivals open models several times larger but still trails the top closed models overseas.`,
+    content: `DeepSeek released V4.1-Flash-1214 on 14 December, describing it as an incremental update trained jointly on Nvidia GPUs and Huawei Ascend 950DT.
+
+Distribution. The model is already live on the official web app, mobile app and API. Developers keep calling deepseek-flash and pricing is unchanged. Code and weights are published on Hugging Face and ModelScope under the MIT licence.
+
+What changed. DeepSeek says the main gains come from parallel tool calling, which shortens the wait for tool returns and improves the performance versus wall-clock frontier on DeepSWE v1.1 and Terminal-Bench 4.1 at roughly the same total output length as the previous version.
+
+Reported scores. Terminal-Bench 4.1 61.1; Terminal-Bench Science 0.1 46.5; SWE-sweep 13.1; OSWorld V2.1 83.3 on an 82-task offline subset; THU-ResearchMath 65.7. The coding-agent figures were run through the Claude Code harness.
+
+Company caveat. DeepSeek says the model is competitive with open models several times its parameter count but still behind leading closed overseas models. All benchmark numbers are vendor-reported.`,
+    category: 'industry',
+    source: 'DeepSeek official release via OPC China daily (2026-12-15); DeepSeek announcement (2026-12-14)',
+    date: '2026-12-14',
+    tags: ['DeepSeek', 'Open Source', 'Agents', 'Benchmarks', 'China'],
+  },
+  {
+    id: 501,
+    title: `Curium, Founded by the Authors of the 2023 GEO Paper, Exits Stealth With a $9M Seed; 2026 AI-Visibility Funding Totals About $339M While AI Overviews External-Link Share Falls From 71% to 15%`,
+    summary: `Curium, founded by Ameet Deshpande, Vishvak Murahari and Karthik Narasimhan, co-authors of the 2023 Princeton paper that introduced generative engine optimisation, exited stealth on 9 December with a $9 million seed led by General Catalyst, with Nexus Venture Partners and Vicus Ventures. The company says it signed 20 enterprise clients in six months, including NYSE, HelloFresh, Beis and Superpower, and reached $2 million ARR, targeting 100 clients; all figures are company-reported. CTC Decoded tallies five disclosed AI-visibility rounds in 2026 at about $339.2 million, led by Profound's $180 million Series D at a $1.8 billion valuation. In the same week Peec AI data reported by Search Engine Roundtable showed the share of Google AI Overviews with external links fell to 15.0% on 11 December after peaking at 71% following a September change.`,
+    content: `The raise. Curium came out of stealth on 9 December with a $9 million seed led by General Catalyst, with Nexus Venture Partners and Vicus Ventures participating. Its founders co-authored "GEO: Generative Engine Optimization", the 2023 Princeton paper that named the practice; the paper reported visibility gains of up to 40% in its tests.
+
+Company numbers, unverified. Curium says it signed 20 enterprise clients within six months, including NYSE, HelloFresh, Beis and Superpower plus Indian brands in skincare, real estate, retail and education, and that it reached $2 million in annual recurring revenue. It says customers were 2.3 times more likely to be the first brand an AI names within 90 days. These figures are company-reported and not audited; the HelloFresh results measure recommendations, not orders.
+
+The category's money. CTC Decoded counts five disclosed 2026 rounds in AI visibility and GEO at about $339.2 million: Profound's $96 million Series C in February, Bluefish's $43 million Series B in April, Profound's $180 million Series D in September at a $1.8 billion valuation, Azoma's $11.2 million Series A in October and Curium's $9 million seed in December. Disclosed rounds only.
+
+Two businesses, not one. One side measures visibility across engines; the other executes by writing and fixing the content itself. Curium sells execution, under the line "we do the O in GEO". Execution can displace agency and content budgets but is harder to prove.
+
+The platform risk. Peec AI data reported by Search Engine Roundtable showed the share of Google AI Overviews containing external links peaked at 71% after a September change and fell back to 15.0% of tracked answers on 11 December. Visibility moves with platform settings, not only with the vendor's work; trackers use different query sets, so treat the level as directional.
+
+Buyer checklist. Ask for an outcome metric measured in your own analytics (clicks, leads or sales from AI referrals), a control set of unchanged pages, clear ownership and legal review of vendor-written content, and annotation of model changes the way SEO teams annotate core updates.`,
+    category: 'industry',
+    source: 'CTC Decoded (2026-12-12/13, citing Curium, Business Standard, Search Engine Watch); Business of GTM (2026-12-10); Search Engine Roundtable citing Peec AI (2026-12-11)',
+    date: '2026-12-13',
+    tags: ['GEO', 'Funding', 'Curium', 'AI Visibility', 'Google'],
+  },
+  {
+    id: 502,
+    title: `SAG Tests 17 AI Models in Chinese and English: Chinese Prompts Fill 44 of 120 Top-10 Slots With Chinese Products, English Prompts Only 3; Perplexity's 120 Answers Cite 2,346 Pages, 9 of Top 12 Sites Are Brand-Owned`,
+    summary: `SAG's 1 December bilingual survey queried 17 AI models - eight Western (ChatGPT, Claude, Gemini, Grok, Meta AI, Le Chat, Perplexity, Amazon Nova) and nine Chinese (DeepSeek, Doubao, Qwen, Kimi, Zhipu, ERNIE, Yuanbao, MiniMax, Step) - on 12 categories with five buyer questions each in Chinese and English, collecting 2,039 answers. Across the 120 top-10 slots in 12 categories, Chinese prompts put 44 Chinese products in the top 10 versus just 3 with English prompts. Western models recommended Chinese brands in 30.9% of their Chinese-prompt picks versus 2.2% in English; Chinese models went from 36.9% to 1.9%. English answers concentrated harder: 35 brands were named by all 17 models in English versus 17 in Chinese, while Chinese answers contained 517 distinct brands versus 355 in English. Perplexity's 120 answers cited 2,346 pages from 933 sites; nine of the top 12 cited sites were brand sites or blogs, and about 45.6% of cited pages were list or comparison articles. Sixteen of 17 models did not browse, and each question was asked once.`,
+    content: `The design. SAG asked 17 models 12 categories of buyer questions, five per category, in Chinese and English, with no brand named in the questions. The panel: ChatGPT, Claude, Gemini, Grok, Meta AI, Le Chat, Perplexity and Amazon Nova from the West; DeepSeek, Doubao, Qwen, Kimi, Zhipu, ERNIE, Yuanbao, MiniMax and Step from China. Total 2,039 answers, collected on 1 December. Sixteen models did not browse; Perplexity searched the web every time and listed its sources.
+
+Language decides who gets recommended. Across the 120 top-10 slots in 12 categories, Chinese prompts produced 44 Chinese products; English prompts produced 3. Western models recommended Chinese brands in 30.9% of their Chinese-prompt picks, against 2.2% in English. Chinese models went from 36.9% to 1.9%. The language of the question, not the nationality of the model, is doing the work.
+
+Concentration. 35 brands were named by all 17 models under English prompts, versus 17 under Chinese prompts. English answers contained 355 distinct brands; Chinese answers contained 517, 46% more. The Chinese-language category is less settled, leaving more room for long-tail brands.
+
+What browsing AI cites. Perplexity's 120 answers cited 2,346 pages from 933 sites. Nine of the top 12 cited sites were brand websites or blogs (cloud.tencent.com 49 citations, shopify.com 45, wix.com 36, zapier.com 33); pcmag.com and 163.com were media sites and jiandaoyun.com was an other site. By URL keywords, roughly 45.6% of cited pages were "best X", "X vs Y" or "X recommendations" listicles - 65.5% for English prompts and 26.5% for Chinese.
+
+Cited is not remembered. ueeshop.com was cited 27 times yet only 2 of the 17 models named Ueeshop in the e-commerce platform category. A browsing engine can read you; an offline model may not know you.
+
+For GEO work. Test in the language your buyers ask in. To enter browsing answers, earn placement in "best X" listicles or publish a genuinely useful comparison page that is fair to competitors. State the limits: one answer per question, app versions may browse or personalise, and small rank differences are noise.`,
+    category: 'industry',
+    source: 'SAG (s-a-g.app), bilingual 17-model survey, 2026-12-01',
+    date: '2026-12-01',
+    tags: ['GEO', 'AI Search', 'Bilingual', 'Perplexity', 'Citations'],
+  },
+  {
     id: 497,
     title: `YouTube Is the Most-Cited Domain in Google's AI Answers: It Appears in 37.2% of AI Overviews Answers That Cite a Source, While ChatGPT Cites It in 0.13% and Ranks It 361st`,
     summary: `A Profound study published on 24 November, covering US English prompts from August to October 2026 across six AI platforms and more than 3.7 million cited domains, found YouTube appeared in 37.19% of Google AI Overviews answers that cite at least one source and in 27.42% of AI Mode answers, first on both. It appeared in 3.51% of Perplexity answers, 1.60% of Gemini, 0.78% of Claude and 0.13% of ChatGPT answers, where it ranked 361st. In a separate 11-18 November count, 69.3% of long-form videos cited by Google's three AI experiences had fewer than 10,000 lifetime views. The study disclosed no sample sizes and says the data does not prove that changing a title lifts citations.`,
