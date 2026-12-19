@@ -12,6 +12,56 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
+    id: 509,
+    title: 'OpenAI把2027年定为「精简」之年：要把ChatGPT与ChatGPT Work合并到统一界面，称AI搜索曾独立运行后才并入ChatGPT；2026年收缩AI视频生成、独立浏览器等项目，聚焦企业与代码',
+    summary: '12月17日报道，OpenAI核心产品与平台负责人Thibault Sottiaux受访称，2027年是「精简优化之年」，核心目标是把ChatGPT各项功能尽可能整合到统一界面，最新进展是ChatGPT与ChatGPT Work合并；他提到AI搜索功能此前也曾独立运行一段时间，之后才被并入ChatGPT。Agent被设想用于处理邮件、订餐、预订行程与购物。2026年OpenAI不再布局边缘项目（AI视频生成、独立浏览器、ChatGPT私密对话），转向企业业务与代码开发等核心营收板块；已推出面向个人工作场景的智能体Dots，计划2027年进一步深耕企业市场；近几日发布AI电脑操作界面Skydive与GPT-6.3 Astra；另有报道称计划2027年初启动IPO。',
+    content: `核心信息：
+1. 口径：OpenAI核心产品与平台负责人蒂博·索蒂奥（Thibault Sottiaux）受访表示，2027年被定位为「精简优化之年」，目标是让用户尽可能简便地使用智能体AI；「简洁化」是公司核心目标，最新进展是ChatGPT与ChatGPT Work合并到统一界面。
+2. 入口变化：他提到AI搜索功能此前也曾独立运行一段时间，之后才被并入ChatGPT——独立搜索入口被收回主对话（可对照此前独立浏览器项目的收缩）。
+3. 场景：索蒂奥设想AI智能体不只是概念，而是处理邮件、订餐、预订行程与购物，并称「想要创造可观价值，并不一定要把系统做得过度复杂」。
+4. 收缩与聚焦：2026年OpenAI不再布局边缘项目（AI视频生成、独立浏览器、ChatGPT私密对话等），转向企业业务、代码开发等核心营收板块；已面向个人工作场景推出智能体Dots，索蒂奥称计划2027年进一步深耕企业市场、与企业客户紧密协作；近几日接连发布AI电脑操作界面Skydive与GPT-6.3 Astra，Astra上线后用户量激增、算力吃紧。有报道称公司计划2027年初启动IPO。
+5. 对GEO的含义：入口在合并而不是分裂——独立「AI搜索」产品被并回主对话后，品牌监测应以统一入口（ChatGPT主对话 + Work）为主，历史分产品统计口径会断裂；企业侧与Agent侧权重上升，涉及「被推荐后被下单」的路径（Agent代订、代购）会成为新的可见度战场。
+6. 边界：以上为访谈自述与二手转述，合并节奏、企业版产品形态与IPO时点均未官宣；「AI搜索并入对话」是产品整合而非退出搜索，不能据此推断ChatGPT搜索的份额或引用规则变化。`,
+    category: 'industry',
+    source: 'AI云资讯（2026/12/17 08:32，转述OpenAI产品与平台负责人Thibault Sottiaux访谈）',
+    date: '2026-12-17',
+    tags: ['AI智能体', 'OpenAI', 'ChatGPT', '产品路线'],
+  },
+
+  {
+    id: 510,
+    title: '中望软件把编程智能体排进「夜班」：工程师晚间交目标、次日验收，三个月使用人数从数十扩至数百、Token调用量超初期20倍、人均提升9倍以上、算力平台扩容3倍',
+    summary: '12月18日报道，中望软件自2026年8月起在研发内网部署非与智能（Firmior AI）的Firmior Code智能编程平台：工程师下班前提交写清目标的长任务，智能体在设定权限与运行环境内持续执行，次日工程师审查、取舍、验收；GPU服务器白天跑交互式开发、夜间跑长程任务。三个月后使用人数从数十人扩到数百人，Token调用总量超过初期20倍，人均调用量提升9倍以上，算力平台扩容3倍。中望要求GPU算力平台、大模型与推理框架、智能体及运行环境全链路留在内网，智能体读哪些上下文、可调用哪些工具、跑多久、产出什么由企业决定。',
+    content: `核心信息：
+1. 场景：2026年8月之后，国内首家A股上市研发设计类工业软件企业（中望软件，覆盖二维CAD、三维CAD/CAM与多学科仿真）在研发内网部署非与智能（Firmior AI）的Firmior Code 智能编程平台：工程师下班前把一段写清目标的长任务交给编程智能体，次日早上审查结果；白天GPU服务器服务交互式开发，夜里跑长程任务，设备利用率上升。
+2. 流程：工程师定目标、划边界 → 智能体在设定的权限与运行环境内持续执行 → 次日工程师审查、取舍、验收。任务包括跨模块梳理代码、补全测试用例、评估业务升级影响。
+3. 数字：三个月里使用人数从数十人扩到数百人，Token调用总量超过初期的20倍，人均调用量提升9倍以上，算力平台扩容3倍；中望近2000名员工、一半以上做研发。
+4. 主权边界：中望要求GPU算力平台、大模型与推理框架、智能体及其运行环境整条链路都留在内网（有厂商只把模型装进机房、模型仍挂公网，被称为「虚拟私有化」）；智能体读哪些上下文、能调用什么工具、跑多久、产出哪些代码与文档由企业自己决定；经验与验证步骤在权限内保存、审查、复用，归企业所有。
+5. 对GEO的含义：核心研发资产进入「内网+智能体」后，外部可检索面进一步收窄（但B2B采购决策仍高度依赖公开信源）；企业需要在官网、权威媒体与行业目录上维持可核验的事实底稿，才能被外部AI检索到。
+6. 边界：报道为服务商与企业的案例自述（12月18日AI云资讯），无第三方审计；Token调用量与人数增长不等于业务产出增长，不能直接外推为行业均值。`,
+    category: 'industry',
+    source: 'AI云资讯（2026/12/18 12:03，非与智能/中望软件案例稿）',
+    date: '2026-12-18',
+    tags: ['AI智能体', '中望软件', '编程智能体', '企业应用'],
+  },
+
+  {
+    id: 511,
+    title: '西门子Mendix 12月18日开放headless development公测：AI编程智能体可不开Studio Pro直接改应用，但统一走同一模型与平台治理（变更审查、策略管控、责任归属、人工审批、审计日志）',
+    summary: '西门子旗下企业级智能体平台Intelligence Center X的执行层Mendix推出headless development：开发者无需启动可视化环境Studio Pro，可用自选的AI编程智能体与工具创建和修改Mendix应用；配套Mendix CLI于2026年12月18日开放公测，计划2027年第一季度正式推出。AI智能体生成的应用与在Studio Pro开发的应用采用同一Mendix模型，并遵循统一的安全、治理与部署标准；提供执行前展示拟改内容的计划模式、运行时与组件策略管控、每应用明确负责团队、关键节点人工审批、以及操作审计日志。西门子Mendix执行副总裁Raymond Kok称，企业不必在开发者想用的编程智能体与业务需要的管控之间做取舍。',
+    content: `核心信息：
+1. 事件：西门子宣布旗下Mendix推出新AI智能体开发方式headless development——开发人员无需启动可视化开发环境Studio Pro，即可使用自选的AI编程智能体与工具创建和修改Mendix应用；配套Mendix CLI于2026年12月18日开放公测，计划2027年第一季度正式推出。Mendix是西门子企业级智能体平台Intelligence Center X的执行层。
+2. 治理机制：通过AI智能体开发的应用与在Studio Pro中开发的应用采用同一Mendix应用模型，并遵循统一的平台安全与治理标准，包括计划模式（执行前展示拟进行变更供审查）、策略管控（获准的运行时版本与Marketplace组件）、明确责任归属（每个应用有负责团队）、关键节点保留人工审批、部署可选公有云/私有云/隔离环境/本地（STACKIT提供欧盟数据主权选项）与操作审计日志。
+3. 观点：Mendix执行副总裁Raymond Kok称，企业不必在开发人员想用的编程智能体与业务所需的管控之间做出取舍；Kemira企业IT架构与集成高级经理称公司正从传统低代码开发转向AI原生软件交付，Mendix CLI让智能体直接参与开发同时保留治理与部署管控。
+4. 与GEO的关系：企业AI治理链（谁改、改了什么、谁负责、何时人工确认、审计可查）正在标准化；这套流程决定智能体能否对外发布或修改内容，也决定未来AI可见度动作的可审计性——当GEO运营由Agent承担时，同样的审批与日志要求会被套用。
+5. 边界：为公司自述口径、无第三方评测；公测范围与2027年正式版功能可能变化；治理能力不等于合规认证。`,
+    category: 'industry',
+    source: 'AI云资讯（2026/12/16 11:42，西门子Mendix官方新闻稿）',
+    date: '2026-12-18',
+    tags: ['AI智能体', '西门子', 'AI治理', '企业应用'],
+  },
+
+  {
     id: 506,
     title: `OpenAI Says Agent Products Rose From 38% to 76% of Enterprise Output Tokens in Six Months and Predicts 2027 Will Be the Year of Agentic Enterprises; Volcengine's Volcano Cup Draws 111 Companies, With Feihe Saving Over RMB 3 Million a Year on Freight and IBM Building 4,000+ Agents`,
     summary: `On 15 December OpenAI published an economic research report, "AI use is accelerating. So is the gap between companies.", saying agent products rose from 38% of its enterprise customers' output tokens six months earlier to 76% by the end of November (3% a year earlier), with financial services and insurance at 62% and manufacturing at 82%. The gap in output tokens per person between the top 10% of companies and the typical firm (45th-55th percentile) widened from 4.9x in May to 8.1x in November, and stands at 19.9x against a typical firm in September 2025. Computer and browser tool use was 15% at top firms against 2% at typical ones. Asana used four parallel Codex agents to compress a five-year migration into about two weeks, and BNY cut legal review time on more than 3,000 annual vendor contracts by 75% with agents. On 17 December, at the Volcengine winter FORCE conference, the enterprise agent forum and Volcano Cup Agent Innovation Contest closed with 111 companies, more than 50,000 employees, over 10,000 works, 161 finalist works from 64 companies and a top 20 including Feihe, Gaotu and IBM. Feihe's scheduling agent gives an emergency plan within 10 seconds, cuts milk-truck waiting to a quarter and saves over RMB 3 million a year in freight; Hailiang has 2,700+ digital employees worth over RMB 35 million a year; IBM has embedded AI in 100+ core workflows and built 4,000+ agents.`,
